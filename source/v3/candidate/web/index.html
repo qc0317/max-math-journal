@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>拾级 · 今天的下一步</title>
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="learning-ux.css"><link rel="stylesheet" href="visual-theme.css">
+</head>
+<body>
+  <div class="prototype-bar"><span><i></i> 新版拾级 · 学习体验 <span class="bar-note">· 仅本机候选 · 共享题库与个人档案分离</span></span><button data-action="about">体验说明 ↗</button></div>
+  <div class="app-shell">
+    <aside id="sidebar"></aside>
+    <div class="workspace"><header id="topbar"></header><main id="main" tabindex="-1"></main><footer>拾级 · 让每一次练习，都成为下一步的依据。<span>本地迁移候选 / 受控共享题库 / 独立个人档案</span></footer></div>
+  </div>
+  <dialog id="modal"><div id="modalBody"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="math.js"></script>
+  <script src="app.js"></script>
+  <script src="d3.v7.9.0.min.js"></script>
+  <script src="knowledge-graph.js"></script>
+  <script src="learning-ux.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+{
+  "scope": "local implementation source export; four explicit portability/privacy adaptations; not production deployment",
+  "files": [
+    {
+      "path": "source/v3/candidate/account_lifecycle.py",
+      "sha256": "aa4a00f9ade6d1533095f55cb2afbea5b5ada23730e736aaf6fbdc1bd8a3f518",
+      "bytes": 11740,
+      "export_adapted": true
+    },
+    {
+      "path": "source/v3/candidate/answer_flow.py",
+      "sha256": "2a1229bcf9e47cf14873966d52733ee288af27c9f3ad5785d29c0176c2c8cd61",
+      "bytes": 3781
+    },
+    {
+      "path": "source/v3/candidate/auto_exam.py",
+      "sha256": "857fe0009147ee122092eea3376832435547cdd34a2b57b4b6f7a780faa9161e",
+      "bytes": 22671
+    },
+    {
+      "path": "source/v3/candidate/choice_projection.py",
+      "sha256": "0b74835f674594c57be3226844224f5cc9398de0f242c4f2836d77fc072b3b4b",
+      "bytes": 1196
+    },
+    {
+      "path": "source/v3/candidate/composer_library.py",
+      "sha256": "37b1ea7f03cf0ca4e52df74d24e9261d65a69707256f57418b3d02447319f84e",
+      "bytes": 9297
+    },
+    {
+      "path": "source/v3/candidate/composer_tools.py",
+      "sha256": "780154612ae4f265723fa991a6b7022120fbd1ef58353b34598d0f237b4c597d",
+      "bytes": 7919
+    },
+    {
+      "path": "source/v3/candidate/difficulty_labels.py",
+      "sha256": "3d40898205527edb67bb395a14d3e409d32c00a87ac97e13dd18832e937e8e00",
+      "bytes": 3497
+    },
+    {
+      "path": "source/v3/candidate/legacy_restore.py",
+      "sha256": "df4570aed45589b6bfa163b053d9a9c53d1b16eeafe5bbce195ae642d850e9a8",
+      "bytes": 5393
+    },
+    {
+      "path": "source/v3/candidate/papers.py",
+      "sha256": "2e381388761ad2651ddb6d5f8c57b3da2be907d19abd00819b3e31747e3595e4",
+      "bytes": 8561
+    },
+    {
+      "path": "source/v3/candidate/school_intake.py",
+      "sha256": "b1cf4739b2754a06f38b7de3751ca041f9494287654cfa793851350d4c4e49ac",
+      "bytes": 19298
+    },
+    {
+      "path": "source/v3/candidate/school_intake_operator.py",
+      "sha256": "43e713909661d0735b92f2ccdc4843888218a9b2ff5152b63e124d9726de0753",
+      "bytes": 3729
+    },
+    {
+      "path": "source/v3/candidate/service.py",
+      "sha256": "900a4353f61a77eeedb242a632d329c89d21d652109a154666cef3deee702bfd",
+      "bytes": 63510,
+      "export_adapted": true
+    },
+    {
+      "path": "source/v3/candidate/social_projection.py",
+      "sha256": "e5bc1e5f7cb4fac9dc3e87579677cc661cef46133ce1aea06e04f4a4ed240552",
+      "bytes": 4866
+    },
+    {
+      "path": "source/v3/candidate/social_routes.py",
+      "sha256": "c8ef92a28403702e63c6db753f4e1728dc0b28c144d00edca410fc216d33533c",
+      "bytes": 22760
+    },
+    {
+      "path": "source/v3/learning/service.py",
+      "sha256": "7d807febe130de33729f17be846e246baf67e084cc1c8d968d486dc7650d113c",
+      "bytes": 16643,
+      "export_adapted": true
+    },
+    {
+      "path": "source/v3/runtime/service.py",
+      "sha256": "1e95745cd5356ae2f3f9f182f9dfac5c6e8e81c585a19c6ce6ffc1a8e53ffeaf",
+      "bytes": 43525
+    },
+    {
+      "path": "source/v3/candidate/web/app.js",
+      "sha256": "4392179b4af91fd502fd7a933c7af24e4c9bca8b063796973fbd37b50ea75fc2",
+      "bytes": 105775,
+      "export_adapted": true
+    },
+    {
+      "path": "source/v3/candidate/web/d3.v7.9.0.min.js",
+      "sha256": "f2094bbf6141b359722c4fe454eb6c4b0f0e42cc10cc7af921fc158fceb86539",
+      "bytes": 279706
+    },
+    {
+      "path": "source/v3/candidate/web/index.html",
+      "sha256": "10c58ef90f4a6df4477cbad51813e4844c25f95ac379a21e82696dd1e6f59ffc",
+      "bytes": 1270
+    },
+    {
+      "path": "source/v3/candidate/web/knowledge-graph.js",
+      "sha256": "adb434b52545fc091eb5eead6efafa20e1140f045bef04a35cd2c021804b80ef",
+      "bytes": 6212
+    },
+    {
+      "path": "source/v3/candidate/web/learning-ux.css",
+      "sha256": "960726be366ff414e2c89eaa5edcd1bc1d9fb511437502fa8d20934453546241",
+      "bytes": 44777
+    },
+    {
+      "path": "source/v3/candidate/web/learning-ux.js",
+      "sha256": "5d0a3645bd78853c5cf93b553938d1d54736df16652597af5424d0001decdfdf",
+      "bytes": 277565
+    },
+    {
+      "path": "source/v3/candidate/web/logo.png",
+      "sha256": "934ab2447532e00453c6c92a57dc0fe13059332afeaed17d1430aa85c7553b61",
+      "bytes": 30574
+    },
+    {
+      "path": "source/v3/candidate/web/math.js",
+      "sha256": "0e3a153396167872a150a00bb436db1c40e398daa0bf2c0db994bf77dba3fcf8",
+      "bytes": 9599
+    },
+    {
+      "path": "source/v3/candidate/web/style.css",
+      "sha256": "05c0e2d07051ab67a74d79f171beb4875857b85c7a237d733f60fa22f217ae2c",
+      "bytes": 27026
+    },
+    {
+      "path": "source/v3/candidate/web/visual-theme.css",
+      "sha256": "23a72f91ae0c9a0b4800e0c6c9bdd2ac46d8c77097796b51694a3600a2b0d5e5",
+      "bytes": 43460
+    },
+    {
+      "path": "source/v3/candidate/web/D3-LICENSE.txt",
+      "sha256": "3e6849627f74ff73c257a3ae1efb574015d94fc1035c05ec3c15805165efcbc4",
+      "bytes": 731
+    }
+  ]
+}
