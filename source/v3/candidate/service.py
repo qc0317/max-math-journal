@@ -237,7 +237,7 @@ CREATE TABLE IF NOT EXISTS candidate_meta(key TEXT PRIMARY KEY,value TEXT NOT NU
   return {'editor_difficulty':level}
 
  def question_catalog_entry(self,q,fields):
-  return {**{k:q.get(k) for k in fields},'grade':self.display_grade(q),**self.editor_difficulty_fields(q),**({'source_paper_id':q['source_paper_id']} if q.get('source_paper_id') else {})}
+  return {**{k:q.get(k) for k in fields},**({'applicability':q['applicability']} if q.get('id')=='TAL6B001G6-65-2-03' and q.get('applicability',{}).get('disposition')=='out_of_grade_scope' else {}),'grade':self.display_grade(q),**self.editor_difficulty_fields(q),**({'source_paper_id':q['source_paper_id']} if q.get('source_paper_id') else {})}
 
  def public_question(self,q):
   fields=['id','title','node','difficulty','difficulty_status','version','version_id','statement','options','answer','reference_answer','solution','source_label','source_series']

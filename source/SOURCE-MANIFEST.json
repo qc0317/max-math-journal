@@ -14,8 +14,8 @@
     },
     {
       "path": "source/v3/candidate/auto_exam.py",
-      "sha256": "857fe0009147ee122092eea3376832435547cdd34a2b57b4b6f7a780faa9161e",
-      "bytes": 22671
+      "sha256": "fc45ba2878910134f9de5ee6924e596a2994b3be2d3ade1a5f6351b2cb1eba21",
+      "bytes": 22707
     },
     {
       "path": "source/v3/candidate/choice_projection.py",
@@ -59,8 +59,8 @@
     },
     {
       "path": "source/v3/candidate/service.py",
-      "sha256": "900a4353f61a77eeedb242a632d329c89d21d652109a154666cef3deee702bfd",
-      "bytes": 63510,
+      "sha256": "900ec900341398df12fd6ed083bb68872063a3609525d0f30014819c4623f38e",
+      "bytes": 63667,
       "export_adapted": true
     },
     {
@@ -86,8 +86,8 @@
     },
     {
       "path": "source/v3/candidate/web/app.js",
-      "sha256": "4392179b4af91fd502fd7a933c7af24e4c9bca8b063796973fbd37b50ea75fc2",
-      "bytes": 105775,
+      "sha256": "7a9a511e171bca91cfe260ed3e0b2987ca85807f5c2a06d8095a1fbcc71f704e",
+      "bytes": 106063,
       "export_adapted": true
     },
     {
@@ -122,8 +122,8 @@
     },
     {
       "path": "source/v3/candidate/web/math.js",
-      "sha256": "ce8614b0754ee07feccb04e1eb21572a3b21b4c0b60f8bf473b7abe90647a5f7",
-      "bytes": 9612
+      "sha256": "2bcfc90f478a8bc0353be0e7a0c5005bf0cb0d3507fa69bc61b51b3a493aa42d",
+      "bytes": 9668
     },
     {
       "path": "source/v3/candidate/web/style.css",

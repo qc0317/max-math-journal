@@ -43,7 +43,7 @@ function bankMathText(value){
 
  function argument(s,p){while(p<s.length&&/\s/.test(s[p]))p++;if(p>=s.length)return null;const g=group(s,p);if(g)return{html:math(g.body),body:g.body,end:g.end};if(s[p]==='\\'){const c=command(s,p);if(c)return c;}return{html:math(s[p]),body:s[p],end:p+1};}
 
- const symbols={sum:'∑',pi:'π',times:'×',div:'÷',cdot:'·',pm:'±',approx:'≈',le:'≤',leq:'≤',ge:'≥',geq:'≥',ne:'≠',neq:'≠',infty:'∞',ldots:'…',cdots:'⋯',triangle:'△',angle:'∠',circ:'°',cong:'≌',perp:'⊥',parallel:'∥',Rightarrow:'⇒',mapsto:'↦',in:'∈',to:'→'};
+ const symbols={sum:'∑',pi:'π',times:'×',div:'÷',cdot:'·',pm:'±',approx:'≈',cos:'cos',sin:'sin',arccos:'arccos',theta:'θ',phi:'φ',le:'≤',leq:'≤',ge:'≥',geq:'≥',ne:'≠',neq:'≠',infty:'∞',ldots:'…',cdots:'⋯',triangle:'△',angle:'∠',circ:'°',cong:'≌',perp:'⊥',parallel:'∥',Rightarrow:'⇒',mapsto:'↦',in:'∈',to:'→'};
 
  function command(s,p){
 

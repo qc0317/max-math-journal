@@ -198,6 +198,7 @@ function openAccounts(){if(authBusy){toast('账号操作进行中，请稍候。
 
 let bankFiltersExpanded=false;
 function editorDifficultyBadge(q){
+ if(q.id==='TAL6B001G6-65-2-03'&&q.applicability?.disposition==='out_of_grade_scope')return ' <span class="pill gray">拓展·超出来源年级常规范围</span>';
  const level=q.editor_difficulty??questions.find(item=>item.id===q.id&&item.version_id===q.version_id)?.editor_difficulty;
  return level==null?'':` <span class="pill gray">评定难度 · ${level}级</span>`;
 }
@@ -239,7 +240,7 @@ function questionRows(qs,{selection=false,personal=true,mobileCards=false}={}){
    ${selection?`<td role="cell" class="bank-select-cell"><input type="checkbox" data-select="${esc(q.id)}" ${unavailableQuestionIDs.has(q.id)?'disabled':''} aria-label="选择${esc(q.title||q.id)}" ${selected.has(q.id)?'checked':''}></td>`:''}
    <td role="cell" class="bank-title-cell"><button class="question-title" data-go="q/${esc(q.id)}">${esc(q.title||q.id)}</button><small class="question-id">${[q.id,bankGrade(q)||'年级未标注',q.source_label].filter(Boolean).map(esc).join(' · ')}</small></td>
    <td role="cell" class="bank-node-cell" data-mobile-label="知识点">${esc(N[q.node].name)}</td>
-   <td role="cell" class="bank-level-cell" data-mobile-label="难度"${q.editor_difficulty!=null?' title="跨书系评定"':''}>${level?level+'级':'未评定'}</td>
+   <td role="cell" class="bank-level-cell" data-mobile-label="难度"${q.editor_difficulty!=null?' title="跨书系评定"':''}>${q.id==='TAL6B001G6-65-2-03'&&q.applicability?.disposition==='out_of_grade_scope'?'拓展·超出来源年级常规范围':level?level+'级':'未评定'}</td>
    ${personal?`<td role="cell" class="bank-record-cell" data-mobile-label="我的记录">${user()?statusFor(q.id):'登录后查看'}</td>`:''}
    <td role="cell" class="bank-action-cell"><button class="text-button" data-go="q/${esc(q.id)}">查看</button></td>
   </tr>`;

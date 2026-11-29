@@ -122,7 +122,7 @@ def source_filter(rule,value=()):
  allowed={q.get('source_series') for s in rule['sections'] for q in s['pool']};selected=sorted(set(value))
  check(not selected or rule.get('source_policy')==CROSS_POLICY and set(selected)<=allowed,'invalid_exam_sources');return selected
 
-def scoped_pool(section,blocked,sources):return [q for q in section['pool'] if q['id'] not in blocked and (not sources or q.get('source_series') in sources)]
+def scoped_pool(section,blocked,sources):return [q for q in section['pool'] if q['id'] != 'TAL6B001G6-65-2-03' and q['id'] not in blocked and (not sources or q.get('source_series') in sources)]
 
 def public_summary(rule,blocked=(),sources=(),with_options=True):
  sources=source_filter(rule,sources)
