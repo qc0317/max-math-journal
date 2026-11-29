@@ -122,8 +122,8 @@
     },
     {
       "path": "source/v3/candidate/web/math.js",
-      "sha256": "0e3a153396167872a150a00bb436db1c40e398daa0bf2c0db994bf77dba3fcf8",
-      "bytes": 9599
+      "sha256": "ce8614b0754ee07feccb04e1eb21572a3b21b4c0b60f8bf473b7abe90647a5f7",
+      "bytes": 9612
     },
     {
       "path": "source/v3/candidate/web/style.css",
