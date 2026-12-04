@@ -1,5 +1,6 @@
 """Isolated phase07 candidate: catalog, protected archive and managed local accounts."""
 import argparse,contextlib,copy,gzip,hashlib,hmac,importlib.util,json,mimetypes,os,re,secrets,sqlite3,sys,time,unicodedata
+from html import escape as escape_html
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import quote
@@ -114,6 +115,7 @@ class App(learning.App):
   self.preset_path=HERE/'web/preset-papers.json'
   self.implementation_sha256=file_sha(Path(__file__))
   self.component_sha256={p.relative_to(ROOT).as_posix():file_sha(p) for p in self.input_files+[Path(__file__),HERE/'papers.py',HERE/'answer_flow.py',HERE/'legacy_restore.py',HERE/'composer_tools.py',HERE/'composer_library.py',HERE/'difficulty_labels.py',HERE/'auto_exam.py',HERE/'exam-blueprints.json',HERE/'social_routes.py',HERE/'social_projection.py',HERE/'web/preset-papers.json',ROOT/'v3/learning/service.py',ROOT/'v3/runtime/service.py']}
+  self.component_sha256['v3/runtime/http_boundary.py']=file_sha(ROOT/'v3/runtime/http_boundary.py')
   if self.editor_difficulty.sha256:
    self.component_sha256[self.editor_difficulty_path.relative_to(ROOT).as_posix()]=self.editor_difficulty.sha256
   with contextlib.closing(self.connect()) as db:
@@ -472,9 +474,11 @@ class Handler(learning.Handler):
   return super().input(raw)
 
  def send_json(self,value,status=200,extra=None):
-  # Compress only the catalog projection. No sessions, CSRF tokens, answers,
-  # learner records or assets enter this transport path or a shared cache.
-  if getattr(self,'path_only','') not in ['/api/v1/public/catalog','/api/v1/learning/catalog'] or status!=200:
+  # Only successful data reads. Authentication and token endpoints remain uncompressed.
+  path=getattr(self,'path_only','')
+  catalog=path in ('/api/v1/public/catalog','/api/v1/learning/catalog')
+  learner_read=self.command in ('GET','HEAD') and bool(getattr(self,'user',None)) and re.fullmatch(r'/api/v1/learners/[A-Za-z0-9_-]+/(workspace|archive|asset-index)',path)
+  if status!=200 or not (catalog or learner_read):
    return super().send_json(value,status,extra)
   if getattr(self,'user',None) and isinstance(value,dict):
    value={**value,'auth_epoch':self.user['epoch'],'authorization_version':self.response_version if self.response_version is not None else self.app.version(self.db)}
@@ -500,16 +504,37 @@ class Handler(learning.Handler):
   intake=school_intake.route(self,path,require)
   if intake is not None:return intake
   method=self.command;read=method in ['GET','HEAD']
+  proxy=getattr(self.server,'http_boundary',None)
+  proxied=proxy is not None
+  if proxied:
+   if read and path=='/api/v1/me/recovery-email':
+    self.authenticate()
+    return self.reply({'masked_email':None,'verified':False,'mail_mode':'disabled','password_recovery':'administrator'})
+   if method=='POST' and path in {'/api/v1/me/recovery-email/request','/api/v1/me/recovery-email/confirm','/api/v1/account/password-reset/request','/api/v1/account/password-reset/confirm'}:
+    if path.startswith('/api/v1/me/'):self.authenticate(write=True)
+    raise base.APIError(503,'email_recovery_disabled')
   account_result=account_lifecycle.route(self,path)
-  if account_result is not None:return account_result
+  if account_result is not None:
+   if proxied and method=='POST' and path=='/api/v1/account/invitations':
+    value,status,headers,mime=account_result
+    return self.reply({**value,'invitation_url':proxy.origin+'/app/'+value['fragment']},status,headers,mime)
+   return account_result
   library=composer_library.route(self,path,require,social_projection.share_reason)
   if library is not None:return library
   social=social_routes.route(self,path,read,{'require':require,'canon':canon,'project':lambda app,session,metadata:app.project_publication(session,metadata),'asset_root':ASSETS,'svgcheck':passive_svg,'draft_trashed':composer_library.is_trashed})
   if social is not None:return social
   if read and path=='/api/v1/public/option-projections':return self.reply(self.app.option_projection.index(self.app.public_content()))
-  if read and path=='/health':return self.reply({'ok':True,'schema':'phase07-candidate-v1','local_only':True,'implementation_sha256':self.app.implementation_sha256,'component_sha256':self.app.component_sha256,'catalog_count':len(self.app.versions),'editor_difficulty_status':self.app.editor_difficulty.status})
+  if read and path=='/health':
+   if proxied:return self.reply({'ok':True,'schema':'phase07-candidate-v1','mode':'https-proxy'})
+   return self.reply({'ok':True,'schema':'phase07-candidate-v1','local_only':True,'implementation_sha256':self.app.implementation_sha256,'component_sha256':self.app.component_sha256,'catalog_count':len(self.app.versions),'editor_difficulty_status':self.app.editor_difficulty.status})
   if read and path in ['/','/app','/app/','/app/index.html','/app/app.js','/app/style.css','/app/math.js','/app/logo.png','/app.js','/style.css','/math.js','/logo.png']:
-   name='index.html' if path in ['/','/app','/app/'] else path.split('/')[-1];p=ROOT/'v3/candidate/web'/name;require(p.is_file(),503,'frontend_pending');mime={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.png':'image/png'}[p.suffix];return self.reply(p.read_bytes(),mime=mime)
+   name='index.html' if path in ['/','/app','/app/'] else path.split('/')[-1];p=ROOT/'v3/candidate/web'/name;require(p.is_file(),503,'frontend_pending');mime={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.png':'image/png'}[p.suffix]
+   payload=p.read_bytes()
+   if proxied and name=='index.html':
+    require(payload.count(b'<head>')==1,503,'frontend_origin_unavailable')
+    meta=f'<meta name="shiji-public-origin" content="{escape_html(proxy.origin,quote=True)}">'.encode('utf-8')
+    payload=payload.replace(b'<head>',b'<head>\n  '+meta,1)
+   return self.reply(payload,mime=mime)
   if read and path in ['/app/visual-theme.css','/visual-theme.css','/app/learning-ux.js','/app/learning-ux.css','/app/knowledge-graph.js','/app/d3.v7.9.0.min.js','/learning-ux.js','/learning-ux.css','/knowledge-graph.js','/d3.v7.9.0.min.js']:
    p=ROOT/'v3/candidate/web'/path.split('/')[-1];require(p.is_file(),503,'frontend_pending');return self.reply(p.read_bytes(),mime='text/css; charset=utf-8' if p.suffix=='.css' else 'application/javascript; charset=utf-8')
   if read and path in ['/api/v1/public/exam-blueprints','/api/v1/learning/exam-blueprints','/api/v1/public/exam-candidate','/api/v1/learning/exam-candidate','/api/v1/public/exam-swap','/api/v1/learning/exam-swap'] or method=='POST' and path in ['/api/v1/public/exam-swap','/api/v1/learning/exam-swap']:
@@ -554,7 +579,10 @@ class Handler(learning.Handler):
   match=re.fullmatch(r'/api/v1/public/questions/([A-Za-z0-9_.:()-]+)',path)
   if read and match:
    q=self.app.public_content().get(match[1]);require(q is not None,404,'not_found');prompt=self.query.get('view')==['prompt'];value=self.app.question_prompt(q) if prompt else self.app.public_question(q);return self.reply({'question':value,'question_view':'prompt' if prompt else 'complete',**self.app.option_projection.response(q),'asset_links':[self.app.public_asset_info(r['asset_id']) for r in value['figure_refs']]})
-  if read and path=='/api/v1/account/policy':return self.reply({'registration':'invitation_only','password_recovery':'verified_email','mail_mode':'local_simulation','username_login':True,'local_only':True})
+  if read and path=='/api/v1/account/policy':
+   policy={'registration':'invitation_only','password_recovery':'administrator' if proxied else 'verified_email','mail_mode':'disabled' if proxied else 'local_simulation','username_login':True,'local_only':True}
+   if proxied:policy['public_origin']=proxy.origin
+   return self.reply(policy)
   if method=='POST' and path=='/api/v1/session/login':
    b=self.input();require(set(b)<={'username','email','password'},422,'invalid_login_fields');b['email']=b.pop('username',b.get('email',''));self._forwarded_input=b;return base.Handler.route(self,path)
   if method=='POST' and path=='/api/v1/session/logout':
@@ -690,6 +718,10 @@ def main():
  if args.command=='init-primary':
   try:config=primary_init_config()
   except ValueError as error:p.error(str(error))
+ proxy_config=None
+ if args.command=='serve':
+  try:proxy_config=base.http_boundary.load_proxy_config(os.environ)
+  except ValueError as error:p.error(str(error))
  app=App(args.state_root)
  if args.command=='init-primary':
   secret=sys.stdin.read();secret=secret[:-2] if secret.endswith('\r\n') else secret[:-1] if secret.endswith('\n') else secret
@@ -698,7 +730,11 @@ def main():
   return
  with contextlib.closing(app.connect()) as db:require(db.execute('SELECT 1 FROM candidate_profiles WHERE protected_primary=1').fetchone() is not None,503,'initialize_primary_securely_first')
  server=base.LoopbackServer(('127.0.0.1',args.port),Handler);server.daemon_threads=True;server.app=app
- info={'pid':os.getpid(),'base_url':'http://127.0.0.1:'+str(server.server_port),'state_root':str(app.root),'schema':'phase07-candidate-v1','local_only':True,'implementation_sha256':app.implementation_sha256,'component_sha256':app.component_sha256};(app.root/'process.json').write_text(json.dumps(info,indent=2)+'\n',encoding='utf-8');print(json.dumps({k:info[k] for k in ['pid','base_url','schema']}),flush=True)
+ server.http_boundary=proxy_config
+ info={'pid':os.getpid(),'base_url':'http://127.0.0.1:'+str(server.server_port),'state_root':str(app.root),'schema':'phase07-candidate-v1','local_only':True,'implementation_sha256':app.implementation_sha256,'component_sha256':app.component_sha256}
+ if proxy_config is not None:
+  info.update(base_url=proxy_config.origin,http_mode='https-proxy',loopback_upstream=info['base_url'])
+ (app.root/'process.json').write_text(json.dumps(info,indent=2)+'\n',encoding='utf-8');print(json.dumps({k:info[k] for k in ['pid','base_url','schema']}),flush=True)
  try:server.serve_forever()
  finally:server.server_close()
 

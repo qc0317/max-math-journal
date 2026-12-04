@@ -1,11 +1,10 @@
 {
-  "scope": "local implementation source export; four explicit portability/privacy adaptations; not production deployment",
+  "scope": "Public portable source. Updated app.js and learning-ux.js match the deployed HTTPS assets. Data version is recorded separately.",
   "files": [
     {
       "path": "source/v3/candidate/account_lifecycle.py",
-      "sha256": "aa4a00f9ade6d1533095f55cb2afbea5b5ada23730e736aaf6fbdc1bd8a3f518",
-      "bytes": 11740,
-      "export_adapted": true
+      "sha256": "cd72b5fba0f5f8a93f67a27e8ce7020aa9e9f547a5fc0b3e96f009690f521b6f",
+      "bytes": 12396
     },
     {
       "path": "source/v3/candidate/answer_flow.py",
@@ -59,9 +58,8 @@
     },
     {
       "path": "source/v3/candidate/service.py",
-      "sha256": "900ec900341398df12fd6ed083bb68872063a3609525d0f30014819c4623f38e",
-      "bytes": 63667,
-      "export_adapted": true
+      "sha256": "f0950c8bf33684415b1bf52ceffcf2a8d8cbdce143abe9c1b05f4e8d42f29af3",
+      "bytes": 65665
     },
     {
       "path": "source/v3/candidate/social_projection.py",
@@ -74,21 +72,14 @@
       "bytes": 22760
     },
     {
-      "path": "source/v3/learning/service.py",
-      "sha256": "7d807febe130de33729f17be846e246baf67e084cc1c8d968d486dc7650d113c",
-      "bytes": 16643,
-      "export_adapted": true
-    },
-    {
-      "path": "source/v3/runtime/service.py",
-      "sha256": "1e95745cd5356ae2f3f9f182f9dfac5c6e8e81c585a19c6ce6ffc1a8e53ffeaf",
-      "bytes": 43525
-    },
-    {
       "path": "source/v3/candidate/web/app.js",
-      "sha256": "7a9a511e171bca91cfe260ed3e0b2987ca85807f5c2a06d8095a1fbcc71f704e",
-      "bytes": 106063,
-      "export_adapted": true
+      "sha256": "dba93724bf465c988bf54242a78d910316837943524b2f23446220986e230fc3",
+      "bytes": 107433
+    },
+    {
+      "path": "source/v3/candidate/web/D3-LICENSE.txt",
+      "sha256": "3e6849627f74ff73c257a3ae1efb574015d94fc1035c05ec3c15805165efcbc4",
+      "bytes": 731
     },
     {
       "path": "source/v3/candidate/web/d3.v7.9.0.min.js",
@@ -107,13 +98,13 @@
     },
     {
       "path": "source/v3/candidate/web/learning-ux.css",
-      "sha256": "960726be366ff414e2c89eaa5edcd1bc1d9fb511437502fa8d20934453546241",
-      "bytes": 44777
+      "sha256": "52eb45065fae927155ee8a99569478e0842a4bfc95d04743ed9fff6b835a5e6b",
+      "bytes": 96421
     },
     {
       "path": "source/v3/candidate/web/learning-ux.js",
-      "sha256": "5d0a3645bd78853c5cf93b553938d1d54736df16652597af5424d0001decdfdf",
-      "bytes": 277565
+      "sha256": "2cb37a483625394472c1a4d6ea96c405d118f5826f3fac63f5da025593333f01",
+      "bytes": 318198
     },
     {
       "path": "source/v3/candidate/web/logo.png",
@@ -126,6 +117,11 @@
       "bytes": 9668
     },
     {
+      "path": "source/v3/candidate/web/preset-papers.json",
+      "sha256": "2a8a434d5eb635f4be64128eb209d03fa69dc38f5d13b91ea862499307ecdfea",
+      "bytes": 100209
+    },
+    {
       "path": "source/v3/candidate/web/style.css",
       "sha256": "05c0e2d07051ab67a74d79f171beb4875857b85c7a237d733f60fa22f217ae2c",
       "bytes": 27026
@@ -136,9 +132,19 @@
       "bytes": 43460
     },
     {
-      "path": "source/v3/candidate/web/D3-LICENSE.txt",
-      "sha256": "3e6849627f74ff73c257a3ae1efb574015d94fc1035c05ec3c15805165efcbc4",
-      "bytes": 731
+      "path": "source/v3/learning/service.py",
+      "sha256": "7d807febe130de33729f17be846e246baf67e084cc1c8d968d486dc7650d113c",
+      "bytes": 16643
+    },
+    {
+      "path": "source/v3/runtime/http_boundary.py",
+      "sha256": "55f0dc9094bb0df3f1ded0e02f5469818b39bde505a1decd3e4b2b3e55d8c37d",
+      "bytes": 4187
+    },
+    {
+      "path": "source/v3/runtime/service.py",
+      "sha256": "98d6cd4d2636ceb72a0a8bcf35d8faae356b97bc211e3d59c70cc995b965d1bb",
+      "bytes": 44377
     }
   ]
 }

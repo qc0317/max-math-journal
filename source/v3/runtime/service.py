@@ -4,6 +4,7 @@ import contextlib
 import datetime as dt
 import hashlib
 import hmac
+import importlib.util
 import json
 import mimetypes
 import os
@@ -21,6 +22,11 @@ from pathlib import Path
 from urllib.parse import urlsplit, parse_qs, unquote, quote
 
 ROOT = Path(__file__).resolve().parents[2]
+_proxy_spec = importlib.util.spec_from_file_location(
+    "shiji_runtime_http_boundary", Path(__file__).resolve().with_name("http_boundary.py")
+)
+http_boundary = importlib.util.module_from_spec(_proxy_spec)
+_proxy_spec.loader.exec_module(http_boundary)
 REVIEW = ROOT/'reviews/shared-personal-phase45-20261121'
 MAX_BODY = 4 * 1024 * 1024
 SCOPES = {'records:read', 'records:write', 'assets:read', 'assets:write'}
@@ -318,12 +324,26 @@ class Handler(BaseHTTPRequestHandler):
         return row
 
     def boundary(self):
+        proxy = getattr(self.server, 'http_boundary', None)
+        if proxy is not None:
+            try:
+                proxy.verify(self.client_address[0], self.headers, self.command)
+            except http_boundary.BoundaryError as exc:
+                raise APIError(exc.status, exc.code) from None
+            require(len(self.path)<=4096,414,'uri_too_long')
+            return
         expected = '127.0.0.1:'+str(self.server.server_port)
         require(self.headers.get('Host') == expected,403,'invalid_host')
         origin = self.headers.get('Origin')
         require(origin is None or origin == 'http://'+expected,403,'invalid_origin')
         require(self.headers.get('Sec-Fetch-Site') not in ['cross-site'],403,'cross_site_request')
         require(len(self.path)<=4096,414,'uri_too_long')
+
+    def session_cookie(self, value, max_age):
+        fields = f'{COOKIE}={value}; HttpOnly; SameSite=Strict; Path=/; Max-Age={max_age}'
+        if getattr(self.server, 'http_boundary', None) is not None:
+            fields += '; Secure'
+        return fields
 
     def do_OPTIONS(self): self.dispatch()
     def do_GET(self): self.dispatch()
@@ -421,7 +441,7 @@ class Handler(BaseHTTPRequestHandler):
             token = secrets.token_urlsafe(32)
             self.db.execute('INSERT INTO sessions VALUES(?,?,?,?)',(digest(token),user['id'],user['epoch'],int(now)+3600))
             self.user, self.raw_token = user,token
-            return self.reply(self.app.context(self.db,user,token),headers={'Set-Cookie':f'{COOKIE}={token}; HttpOnly; SameSite=Strict; Path=/; Max-Age=3600'})
+            return self.reply(self.app.context(self.db,user,token),headers={'Set-Cookie':self.session_cookie(token,3600)})
         if method == 'POST' and path == '/api/v1/accounts':
             body = self.input()
             require(set(body)<={'email','password','display_name'},422,'unknown_account_fields')
@@ -442,7 +462,7 @@ class Handler(BaseHTTPRequestHandler):
             self.db.execute('UPDATE users SET epoch=epoch+1 WHERE id=?',(user['id'],))
             self.app.bump(self.db)
             self.user = self.db.execute('SELECT * FROM users WHERE id=?',(user['id'],)).fetchone()
-            return self.reply({'ok':True},headers={'Set-Cookie':f'{COOKIE}=; HttpOnly; SameSite=Strict; Path=/; Max-Age=0'})
+            return self.reply({'ok':True},headers={'Set-Cookie':self.session_cookie('',0)})
         if read and path == '/api/v1/me/learners':
             return self.reply({'learners':self.app.context(self.db,user,self.raw_token)['learners']})
         if read and path == '/api/v1/content/questions/Q-DEMO':

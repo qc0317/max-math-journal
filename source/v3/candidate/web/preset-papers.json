@@ -1,0 +1,2458 @@
+{
+  "schema": "shiji-preset-papers-v2",
+  "papers": [
+    {
+      "id": "PRESET-G6-01",
+      "title": "6年级·奇数与偶数",
+      "grade": 6,
+      "node_ids": [
+        "number.divisibility",
+        "number.arithmetic",
+        "application.invariant"
+      ],
+      "description": "奇数与偶数专题练习；沿用既有题目与完整解法，预计25分钟。",
+      "estimated_minutes": 25,
+      "ids": [
+        "JDX6U001P013Q01",
+        "JDX6U001P014Q02",
+        "JDX6U001P015Q03",
+        "JDX6U001P017Q03",
+        "JDX6U001P017Q10",
+        "JDX6U001P018Q06"
+      ],
+      "question_versions": {
+        "JDX6U001P013Q01": "JDX6U001P013Q01@snapshot:bed3b5bf75f9857445ed",
+        "JDX6U001P014Q02": "JDX6U001P014Q02@snapshot:0efe203b732882a22f54",
+        "JDX6U001P015Q03": "JDX6U001P015Q03@snapshot:d99bf6a3ac0dd21daac0",
+        "JDX6U001P017Q03": "JDX6U001P017Q03@snapshot:481a2d4db6a90068b2ff",
+        "JDX6U001P017Q10": "JDX6U001P017Q10@snapshot:c66c38837260465926d9",
+        "JDX6U001P018Q06": "JDX6U001P018Q06@snapshot:308ad76b7713d191c8aa"
+      },
+      "level": "专题"
+    },
+    {
+      "id": "PRESET-G6-02",
+      "title": "6年级·一元一次不等式",
+      "grade": 6,
+      "node_ids": [
+        "equation.linear-ineq"
+      ],
+      "description": "一元一次不等式专题练习；沿用既有题目与完整解法，预计25分钟。",
+      "estimated_minutes": 25,
+      "ids": [
+        "JDX6L006P091Q01",
+        "JDX6L006P091Q05",
+        "JDX6L006P092Q04",
+        "JDX6L006P093Q02",
+        "JDX6L006P093Q04-02",
+        "JDX6L006P096Q02-01"
+      ],
+      "question_versions": {
+        "JDX6L006P091Q01": "JDX6L006P091Q01@snapshot:98502af2604d64ef0640",
+        "JDX6L006P091Q05": "JDX6L006P091Q05@snapshot:1dbf4b867ef985566735",
+        "JDX6L006P092Q04": "JDX6L006P092Q04@snapshot:d62d503070c82a42cbfb",
+        "JDX6L006P093Q02": "JDX6L006P093Q02@snapshot:a5636b8fea18487e7fb2",
+        "JDX6L006P093Q04-02": "JDX6L006P093Q04-02@snapshot:cf0e78045b990703faf5",
+        "JDX6L006P096Q02-01": "JDX6L006P096Q02-01@snapshot:43e068201cb8502885d9"
+      },
+      "level": "专题"
+    },
+    {
+      "id": "PRESET-G7-01",
+      "title": "7年级·字母表示数与代数式",
+      "grade": 7,
+      "node_ids": [
+        "number.polynomial"
+      ],
+      "description": "字母表示数与代数式专题练习；沿用既有题目与完整解法，预计25分钟。",
+      "estimated_minutes": 25,
+      "ids": [
+        "JDX7U009P012Q01",
+        "JDX7U009P039Q07-03",
+        "JDX7U009P056Q07-05",
+        "JDX7U009P061Q07-01",
+        "JDX7U009P068Q08-01",
+        "JDX7U009P077Q07"
+      ],
+      "question_versions": {
+        "JDX7U009P012Q01": "JDX7U009P012Q01@snapshot:30ed6d745dbdcdf0c5f5",
+        "JDX7U009P039Q07-03": "JDX7U009P039Q07-03@snapshot:7e6dcc0fbd0cc144cea9",
+        "JDX7U009P056Q07-05": "JDX7U009P056Q07-05@snapshot:0338d7874c039a73baf9",
+        "JDX7U009P061Q07-01": "JDX7U009P061Q07-01@snapshot:b9f766e57b7c0d55b3d3",
+        "JDX7U009P068Q08-01": "JDX7U009P068Q08-01@snapshot:c28db73b662576e2c023",
+        "JDX7U009P077Q07": "JDX7U009P077Q07@snapshot:5152676c5f0cf3014087"
+      },
+      "level": "专题"
+    },
+    {
+      "id": "PRESET-G7-02",
+      "title": "7年级·实数的概念",
+      "grade": 7,
+      "node_ids": [
+        "number.rational"
+      ],
+      "description": "实数的概念专题练习；沿用既有题目与完整解法，预计25分钟。",
+      "estimated_minutes": 25,
+      "ids": [
+        "JDX7L012P010Q01",
+        "JDX7L012P010Q02",
+        "JDX7L012P010Q04",
+        "JDX7L012P010Q05",
+        "JDX7L012P010Q07",
+        "JDX7L012P010Q08"
+      ],
+      "question_versions": {
+        "JDX7L012P010Q01": "JDX7L012P010Q01@snapshot:96665b94ec6e5e492b9a",
+        "JDX7L012P010Q02": "JDX7L012P010Q02@snapshot:dbb8723334c0bd925c40",
+        "JDX7L012P010Q04": "JDX7L012P010Q04@snapshot:f6b93896a747f79a6a31",
+        "JDX7L012P010Q05": "JDX7L012P010Q05@snapshot:228d8c66b355f80e82c4",
+        "JDX7L012P010Q07": "JDX7L012P010Q07@snapshot:913200dbc63baaba89ff",
+        "JDX7L012P010Q08": "JDX7L012P010Q08@snapshot:222828f056e876cc6c89"
+      },
+      "level": "专题"
+    },
+    {
+      "id": "PRESET-G8-01",
+      "title": "8年级·二次根式",
+      "grade": 8,
+      "node_ids": [
+        "number.radical"
+      ],
+      "description": "二次根式专题练习；沿用既有题目与完整解法，预计25分钟。",
+      "estimated_minutes": 25,
+      "ids": [
+        "JDX8U016P012Q01",
+        "JDX8U016P013Q03",
+        "JDX8U016P014Q01-04",
+        "JDX8U016P015Q01",
+        "JDX8U016P015Q11",
+        "JDX8U016P016Q10"
+      ],
+      "question_versions": {
+        "JDX8U016P012Q01": "JDX8U016P012Q01@snapshot:18ee44e5219508858e0a",
+        "JDX8U016P013Q03": "JDX8U016P013Q03@snapshot:01beacf39a4cdcc54cbe",
+        "JDX8U016P014Q01-04": "JDX8U016P014Q01-04@snapshot:ab61c228311d53f74675",
+        "JDX8U016P015Q01": "JDX8U016P015Q01@snapshot:2cdd5adcf1383462c2a1",
+        "JDX8U016P015Q11": "JDX8U016P015Q11@snapshot:ff0c892dc93d8e5301a8",
+        "JDX8U016P016Q10": "JDX8U016P016Q10@snapshot:4ba52453d20f29e822a1"
+      },
+      "level": "专题"
+    },
+    {
+      "id": "PRESET-G8-02",
+      "title": "8年级·二项方程",
+      "grade": 8,
+      "node_ids": [
+        "equation.definition",
+        "equation.structured"
+      ],
+      "description": "二项方程专题练习；沿用既有题目与完整解法，预计25分钟。",
+      "estimated_minutes": 25,
+      "ids": [
+        "JDX8L021P042Q01",
+        "JDX8L021P042Q07-03",
+        "JDX8L021P043Q01-03",
+        "JDX8L021P043Q03-04",
+        "JDX8L021P044Q02-04",
+        "JDX8L021P045Q04"
+      ],
+      "question_versions": {
+        "JDX8L021P042Q01": "JDX8L021P042Q01@snapshot:77098f95c03153884985",
+        "JDX8L021P042Q07-03": "JDX8L021P042Q07-03@snapshot:2ec256f731ac5a96f9dc",
+        "JDX8L021P043Q01-03": "JDX8L021P043Q01-03@snapshot:8bc2a9bf2493a59bca38",
+        "JDX8L021P043Q03-04": "JDX8L021P043Q03-04@snapshot:2fdc8415ee0aa50e5056",
+        "JDX8L021P044Q02-04": "JDX8L021P044Q02-04@snapshot:192eaed6fc59a6c0f4c2",
+        "JDX8L021P045Q04": "JDX8L021P045Q04@snapshot:bf53bf40e990cf2c31ec"
+      },
+      "level": "专题"
+    },
+    {
+      "id": "PRESET-G9-01",
+      "title": "9年级·二次函数的概念",
+      "grade": 9,
+      "node_ids": [
+        "function.quadratic-fn"
+      ],
+      "description": "二次函数的概念专题练习；沿用既有题目与完整解法，预计25分钟。",
+      "estimated_minutes": 25,
+      "ids": [
+        "JDX9A026P049Q01",
+        "JDX9A026P049Q03",
+        "JDX9A026P049Q04",
+        "JDX9A026P049Q06",
+        "JDX9A026P049Q07",
+        "JDX9A026P049Q09"
+      ],
+      "question_versions": {
+        "JDX9A026P049Q01": "JDX9A026P049Q01@snapshot:3e26858a65e01df77e8a",
+        "JDX9A026P049Q03": "JDX9A026P049Q03@snapshot:aa0a9894693a29f20cc8",
+        "JDX9A026P049Q04": "JDX9A026P049Q04@snapshot:f7999f59ece6c7c4149b",
+        "JDX9A026P049Q06": "JDX9A026P049Q06@snapshot:50a9277790a263b5b804",
+        "JDX9A026P049Q07": "JDX9A026P049Q07@snapshot:e752cd547b5b90ac8e63",
+        "JDX9A026P049Q09": "JDX9A026P049Q09@snapshot:149fd0352fdc37717c61"
+      },
+      "level": "专题"
+    },
+    {
+      "id": "PRESET-G9-02",
+      "title": "9年级·统计特征",
+      "grade": 9,
+      "node_ids": [
+        "statistics.summary"
+      ],
+      "description": "统计特征专题练习；沿用既有题目与完整解法，预计25分钟。",
+      "estimated_minutes": 25,
+      "ids": [
+        "JDX9A028P093Q01",
+        "JDX9A028P093Q05",
+        "JDX9A028P096Q01",
+        "JDX9A028P096Q05",
+        "JDX9A028P099Q02",
+        "JDX9A028P099Q06"
+      ],
+      "question_versions": {
+        "JDX9A028P093Q01": "JDX9A028P093Q01@snapshot:a82b0caf3cb422c375e4",
+        "JDX9A028P093Q05": "JDX9A028P093Q05@snapshot:0189cf6aa485ac8c30c2",
+        "JDX9A028P096Q01": "JDX9A028P096Q01@snapshot:d6d83b781838af1fff8f",
+        "JDX9A028P096Q05": "JDX9A028P096Q05@snapshot:0108501992156ec41bc3",
+        "JDX9A028P099Q02": "JDX9A028P099Q02@snapshot:def9019078bc3e231e49",
+        "JDX9A028P099Q06": "JDX9A028P099Q06@snapshot:d236f70f2419f14546ce"
+      },
+      "level": "专题"
+    },
+    {
+      "id": "PRESET-G6-03",
+      "title": "6年级·1.2 因数和倍数·短练",
+      "grade": 6,
+      "node_ids": [
+        "number.divisors"
+      ],
+      "description": "1.2 因数和倍数，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX6U001P011Q01",
+        "JDX6U001P011Q14"
+      ],
+      "question_versions": {
+        "JDX6U001P011Q01": "JDX6U001P011Q01@snapshot:2b4ba06686e43e801085",
+        "JDX6U001P011Q14": "JDX6U001P011Q14@snapshot:929de0da8530d304df7c"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G6-04",
+      "title": "6年级·1.4 素数、合数与分解素因数·短练",
+      "grade": 6,
+      "node_ids": [
+        "number.divisors"
+      ],
+      "description": "1.4 素数、合数与分解素因数，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX6U001P019Q01",
+        "JDX6U001P019Q12"
+      ],
+      "question_versions": {
+        "JDX6U001P019Q01": "JDX6U001P019Q01@snapshot:a56cfcecd9772a8d35ca",
+        "JDX6U001P019Q12": "JDX6U001P019Q12@snapshot:8b4fdfa18d59caabc6b8"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G6-05",
+      "title": "6年级·5.1 有理数的意义·短练",
+      "grade": 6,
+      "node_ids": [
+        "number.arithmetic"
+      ],
+      "description": "5.1 有理数的意义，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX6L005P012Q01",
+        "JDX6L005P012Q03"
+      ],
+      "question_versions": {
+        "JDX6L005P012Q01": "JDX6L005P012Q01@snapshot:b91ee953bb14faf4479c",
+        "JDX6L005P012Q03": "JDX6L005P012Q03@snapshot:fede8fa507f76499c8fb"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G6-06",
+      "title": "6年级·5.3 绝对值·短练",
+      "grade": 6,
+      "node_ids": [
+        "number.arithmetic"
+      ],
+      "description": "5.3 绝对值，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX6L005P018Q01",
+        "JDX6L005P020Q03"
+      ],
+      "question_versions": {
+        "JDX6L005P018Q01": "JDX6L005P018Q01@snapshot:d4df9e86e748c006df7d",
+        "JDX6L005P020Q03": "JDX6L005P020Q03@snapshot:41aa364af940c2cac6ae"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G6-07",
+      "title": "6年级·5.4 有理数的加法·专题",
+      "grade": 6,
+      "node_ids": [
+        "number.arithmetic"
+      ],
+      "description": "5.4 有理数的加法，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX6L005P021Q01",
+        "JDX6L005P022Q01-04",
+        "JDX6L005P024Q01",
+        "JDX6L005P021Q05"
+      ],
+      "question_versions": {
+        "JDX6L005P021Q01": "JDX6L005P021Q01@snapshot:c76948cd5fb00078c114",
+        "JDX6L005P022Q01-04": "JDX6L005P022Q01-04@snapshot:9a1131a5e112457ecc40",
+        "JDX6L005P024Q01": "JDX6L005P024Q01@snapshot:7eb505cc98df9c8dd6c3",
+        "JDX6L005P021Q05": "JDX6L005P021Q05@snapshot:4d6910c1c51659b37f64"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G6-08",
+      "title": "6年级·5.6 有理数的乘法·专题",
+      "grade": 6,
+      "node_ids": [
+        "number.arithmetic"
+      ],
+      "description": "5.6 有理数的乘法，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX6L005P033Q01-01",
+        "JDX6L005P034Q02-05",
+        "JDX6L005P036Q02-02",
+        "JDX6L005P033Q02-01"
+      ],
+      "question_versions": {
+        "JDX6L005P033Q01-01": "JDX6L005P033Q01-01@snapshot:a205da7c8e200cba3177",
+        "JDX6L005P034Q02-05": "JDX6L005P034Q02-05@snapshot:2663079ff15c18663dc3",
+        "JDX6L005P036Q02-02": "JDX6L005P036Q02-02@snapshot:4bc2f3aabced2a560c9c",
+        "JDX6L005P033Q02-01": "JDX6L005P033Q02-01@snapshot:9e06d1489e0f26d2ac78"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G6-09",
+      "title": "6年级·6.3 一元一次方程及其解法·专题",
+      "grade": 6,
+      "node_ids": [
+        "equation.linear"
+      ],
+      "description": "6.3 一元一次方程及其解法，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX6L006P056Q01",
+        "JDX6L006P058Q03",
+        "JDX6L006P059Q02-02",
+        "JDX6L006P060Q10"
+      ],
+      "question_versions": {
+        "JDX6L006P056Q01": "JDX6L006P056Q01@snapshot:e0451a001b244fac85b5",
+        "JDX6L006P059Q02-02": "JDX6L006P059Q02-02@snapshot:80031dc14a469d32a47e",
+        "JDX6L006P060Q10": "JDX6L006P060Q10@snapshot:f84dbf9e60e9b6df5135",
+        "JDX6L006P058Q03": "JDX6L006P058Q03@snapshot:b662eecffa468e15b445"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G6-10",
+      "title": "6年级·6.7 一元一次不等式组·专题",
+      "grade": 6,
+      "node_ids": [
+        "equation.linear-ineq"
+      ],
+      "description": "6.7 一元一次不等式组，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX6L006P097Q01-01",
+        "JDX6L006P097Q02-02",
+        "JDX6L006P098Q03-01",
+        "JDX6L006P098Q04-04"
+      ],
+      "question_versions": {
+        "JDX6L006P097Q01-01": "JDX6L006P097Q01-01@snapshot:29796be70cf344057bbb",
+        "JDX6L006P097Q02-02": "JDX6L006P097Q02-02@snapshot:6526f75826b1771187c5",
+        "JDX6L006P098Q03-01": "JDX6L006P098Q03-01@snapshot:88f17ef2a0fb636bc83e",
+        "JDX6L006P098Q04-04": "JDX6L006P098Q04-04@snapshot:935b1ea618d780f34fb6"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G6-11",
+      "title": "6年级·数式与方程综合A·综合",
+      "grade": 6,
+      "node_ids": [
+        "number.arithmetic",
+        "equation.linear",
+        "equation.linear-system",
+        "equation.linear-ineq"
+      ],
+      "description": "数式与方程综合A，6题；预计35分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 35,
+      "ids": [
+        "JDX6L005P027Q01-04",
+        "JDX6L006P058Q04",
+        "JDX6L005P027Q02-02",
+        "JDX6L010P106Q1",
+        "JDX6L005P027Q01-02",
+        "JDX6L009P105Q11"
+      ],
+      "question_versions": {
+        "JDX6L005P027Q01-04": "JDX6L005P027Q01-04@snapshot:c6526ffdcb8e6bb34bfd",
+        "JDX6L005P027Q02-02": "JDX6L005P027Q02-02@snapshot:f7514cff27bd47aceb20",
+        "JDX6L010P106Q1": "JDX6L010P106Q1@snapshot:7698fc2b2f7cd577ed42",
+        "JDX6L005P027Q01-02": "JDX6L005P027Q01-02@snapshot:2937170c8f9c99805c58",
+        "JDX6L009P105Q11": "JDX6L009P105Q11@snapshot:ca6eede292133d0033f2",
+        "JDX6L006P058Q04": "JDX6L006P058Q04@snapshot:a4c9b4662da20ae2e489"
+      },
+      "level": "专题",
+      "practice_kind": "综合"
+    },
+    {
+      "id": "PRESET-G6-12",
+      "title": "6年级·数式与方程综合B·综合",
+      "grade": 6,
+      "node_ids": [
+        "number.arithmetic",
+        "equation.linear-system",
+        "equation.linear-ineq"
+      ],
+      "description": "数式与方程综合B，6题；预计35分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 35,
+      "ids": [
+        "JDX6L005P027Q02-03",
+        "JDX6L010P106Q2",
+        "JDX6L005P027Q01-01",
+        "JDX6L008P104Q32",
+        "JDX6L005P027Q03-01",
+        "JDX6L010P106Q3"
+      ],
+      "question_versions": {
+        "JDX6L005P027Q02-03": "JDX6L005P027Q02-03@snapshot:e5614033ff0864e3d7b0",
+        "JDX6L010P106Q2": "JDX6L010P106Q2@snapshot:4ef77f587e0ef4527a90",
+        "JDX6L005P027Q01-01": "JDX6L005P027Q01-01@snapshot:2618e268da8257170883",
+        "JDX6L008P104Q32": "JDX6L008P104Q32@snapshot:764047009979b61078c1",
+        "JDX6L005P027Q03-01": "JDX6L005P027Q03-01@snapshot:e4bbc52e81043d790956",
+        "JDX6L010P106Q3": "JDX6L010P106Q3@snapshot:12be922c2d1a27469c04"
+      },
+      "level": "专题",
+      "practice_kind": "综合"
+    },
+    {
+      "id": "PRESET-G7-03",
+      "title": "7年级·9.8 幂的乘方·短练",
+      "grade": 7,
+      "node_ids": [
+        "number.powers"
+      ],
+      "description": "9.8 幂的乘方，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX7U009P031Q01",
+        "JDX7U009P033Q04-02"
+      ],
+      "question_versions": {
+        "JDX7U009P031Q01": "JDX7U009P031Q01@snapshot:608fefcaa454304eb055",
+        "JDX7U009P033Q04-02": "JDX7U009P033Q04-02@snapshot:644aeacb52bc7f011b3a"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G7-04",
+      "title": "7年级·9.12 完全平方公式·短练",
+      "grade": 7,
+      "node_ids": [
+        "number.polynomial"
+      ],
+      "description": "9.12 完全平方公式，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX7U009P051Q01",
+        "JDX7U009P050Q06"
+      ],
+      "question_versions": {
+        "JDX7U009P051Q01": "JDX7U009P051Q01@snapshot:3b9d1e36bba91164b16f",
+        "JDX7U009P050Q06": "JDX7U009P050Q06@snapshot:2cffb4989a16fd580fed"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G7-05",
+      "title": "7年级·10.2 分式的基本性质·短练",
+      "grade": 7,
+      "node_ids": [
+        "number.fraction"
+      ],
+      "description": "10.2 分式的基本性质，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX7U010P081Q01-01",
+        "JDX7U010P080Q06-04"
+      ],
+      "question_versions": {
+        "JDX7U010P081Q01-01": "JDX7U010P081Q01-01@snapshot:f1eef2a5c22d52691bac",
+        "JDX7U010P080Q06-04": "JDX7U010P080Q06-04@snapshot:06cc74ab5ea6e6036cb0"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G7-06",
+      "title": "7年级·12.2 平方根和开平方·短练",
+      "grade": 7,
+      "node_ids": [
+        "number.rational"
+      ],
+      "description": "12.2 平方根和开平方，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX7L012P011Q01",
+        "JDX7L012P016Q06"
+      ],
+      "question_versions": {
+        "JDX7L012P011Q01": "JDX7L012P011Q01@snapshot:2fa10b733a900d1f23c6",
+        "JDX7L012P016Q06": "JDX7L012P016Q06@snapshot:55f27674ef435232fcf5"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G7-07",
+      "title": "7年级·9.15 十字相乘法·专题",
+      "grade": 7,
+      "node_ids": [
+        "number.polynomial"
+      ],
+      "description": "9.15 十字相乘法，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX7U009P061Q01",
+        "JDX7U009P063Q05-02",
+        "JDX7U009P066Q03-01",
+        "JDX7U009P068Q09"
+      ],
+      "question_versions": {
+        "JDX7U009P061Q01": "JDX7U009P061Q01@snapshot:ef04247b0440ff5d14c4",
+        "JDX7U009P063Q05-02": "JDX7U009P063Q05-02@snapshot:9dc5a910cd5959f3c948",
+        "JDX7U009P066Q03-01": "JDX7U009P066Q03-01@snapshot:f4d1bd4fe0ef719be724",
+        "JDX7U009P068Q09": "JDX7U009P068Q09@snapshot:c185b42b29b4bcd2d6da"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G7-08",
+      "title": "7年级·10.4 分式的加减·专题",
+      "grade": 7,
+      "node_ids": [
+        "number.fraction",
+        "application.model"
+      ],
+      "description": "10.4 分式的加减，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX7U010P089Q01",
+        "JDX7U010P094Q01",
+        "JDX7U010P105Q05",
+        "JDX7U010P108Q04"
+      ],
+      "question_versions": {
+        "JDX7U010P089Q01": "JDX7U010P089Q01@snapshot:6df23604a47563f4e9ca",
+        "JDX7U010P094Q01": "JDX7U010P094Q01@snapshot:a3dcd21097c62dc9c6df",
+        "JDX7U010P105Q05": "JDX7U010P105Q05@snapshot:813de2fc63d1830f5d05",
+        "JDX7U010P108Q04": "JDX7U010P108Q04@snapshot:86dba04d4b2201e5b1f7"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G7-09",
+      "title": "7年级·10.5 可以化成一元一次方程的分式方程·专题",
+      "grade": 7,
+      "node_ids": [
+        "equation.fraction-eq"
+      ],
+      "description": "10.5 可以化成一元一次方程的分式方程，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX7U010P111Q01",
+        "JDX7U010P114Q04",
+        "JDX7U010P117Q07",
+        "JDX7U010P109Q09"
+      ],
+      "question_versions": {
+        "JDX7U010P111Q01": "JDX7U010P111Q01@snapshot:ac0509135727de9d8474",
+        "JDX7U010P114Q04": "JDX7U010P114Q04@snapshot:bbd0c0636d3c022e72a6",
+        "JDX7U010P117Q07": "JDX7U010P117Q07@snapshot:b40ed460d4fdf6141d22",
+        "JDX7U010P109Q09": "JDX7U010P109Q09@snapshot:05f8faf2dcc991ccae9b"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G7-10",
+      "title": "7年级·15.2 直角坐标平面内点的运动·专题",
+      "grade": 7,
+      "node_ids": [
+        "function.coordinate"
+      ],
+      "description": "15.2 直角坐标平面内点的运动，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX7L015P103Q01",
+        "JDX7L015P104Q05",
+        "JDX7L015P106Q03",
+        "JDX7L015P109Q01"
+      ],
+      "question_versions": {
+        "JDX7L015P103Q01": "JDX7L015P103Q01@snapshot:d44d41d468859bd43bde",
+        "JDX7L015P104Q05": "JDX7L015P104Q05@snapshot:f4d01b2355df6b585e14",
+        "JDX7L015P106Q03": "JDX7L015P106Q03@snapshot:89ab756e99b2bc98787f",
+        "JDX7L015P109Q01": "JDX7L015P109Q01@snapshot:bdd51018405e2384f6fb"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G7-11",
+      "title": "7年级·数式与方程与函数综合A·综合",
+      "grade": 7,
+      "node_ids": [
+        "number.polynomial",
+        "equation.fraction-eq",
+        "function.coordinate"
+      ],
+      "description": "数式与方程与函数综合A，6题；预计35分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 35,
+      "ids": [
+        "JDX7U009P048Q02-02",
+        "JDX7U010P116Q01",
+        "JDX7L015P103Q09",
+        "JDX7U009P048Q02-01",
+        "JDX7U010P115Q05",
+        "JDX7L015P103Q08"
+      ],
+      "question_versions": {
+        "JDX7U009P048Q02-02": "JDX7U009P048Q02-02@snapshot:0ae92103bbf7d387b262",
+        "JDX7U010P116Q01": "JDX7U010P116Q01@snapshot:203d0a51ef389d8af772",
+        "JDX7L015P103Q09": "JDX7L015P103Q09@snapshot:e17415cf60d62fec94cc",
+        "JDX7U009P048Q02-01": "JDX7U009P048Q02-01@snapshot:29c0ada7b05091777e1d",
+        "JDX7U010P115Q05": "JDX7U010P115Q05@snapshot:851d93da17bcbff7fc76",
+        "JDX7L015P103Q08": "JDX7L015P103Q08@snapshot:4ceb4ee4cb8e24a58fdd"
+      },
+      "level": "专题",
+      "practice_kind": "综合"
+    },
+    {
+      "id": "PRESET-G7-12",
+      "title": "7年级·数式与方程与函数综合B·综合",
+      "grade": 7,
+      "node_ids": [
+        "number.polynomial",
+        "equation.fraction-eq",
+        "function.coordinate"
+      ],
+      "description": "数式与方程与函数综合B，6题；预计35分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 35,
+      "ids": [
+        "JDX7U009P048Q03",
+        "JDX7U010P116Q02",
+        "JDX7L015P104Q01",
+        "JDX7U009P048Q01",
+        "JDX7U010P115Q04",
+        "JDX7L015P103Q07"
+      ],
+      "question_versions": {
+        "JDX7U009P048Q03": "JDX7U009P048Q03@snapshot:128107047a5943b9e468",
+        "JDX7U010P116Q02": "JDX7U010P116Q02@snapshot:478b084ed5eac06d9357",
+        "JDX7L015P104Q01": "JDX7L015P104Q01@snapshot:682b2060d889a5396e7e",
+        "JDX7U009P048Q01": "JDX7U009P048Q01@snapshot:9d020e03f3ae4f74dcf7",
+        "JDX7U010P115Q04": "JDX7U010P115Q04@snapshot:2bd1be8d8b96a9c369c5",
+        "JDX7L015P103Q07": "JDX7L015P103Q07@snapshot:0e7e7f8095bfc5c7a308"
+      },
+      "level": "专题",
+      "practice_kind": "综合"
+    },
+    {
+      "id": "PRESET-G8-03",
+      "title": "8年级·16.2 最简二次根式和同类二次根式·短练",
+      "grade": 8,
+      "node_ids": [
+        "number.radical"
+      ],
+      "description": "16.2 最简二次根式和同类二次根式，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX8U016P017Q01",
+        "JDX8U016P019Q05-05"
+      ],
+      "question_versions": {
+        "JDX8U016P017Q01": "JDX8U016P017Q01@snapshot:f874065953ac7b85797b",
+        "JDX8U016P019Q05-05": "JDX8U016P019Q05-05@snapshot:1a4e9155a15344cb5111"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G8-04",
+      "title": "8年级·17.2 一元二次方程的解法—开平方法·短练",
+      "grade": 8,
+      "node_ids": [
+        "equation.quadratic"
+      ],
+      "description": "17.2 一元二次方程的解法—开平方法，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX8U017P036Q01",
+        "JDX8U017P036Q02"
+      ],
+      "question_versions": {
+        "JDX8U017P036Q01": "JDX8U017P036Q01@snapshot:b756236eb9b48130871a",
+        "JDX8U017P036Q02": "JDX8U017P036Q02@snapshot:713eb1013aed03fe3b57"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G8-05",
+      "title": "8年级·18.1 函数的概念·短练",
+      "grade": 8,
+      "node_ids": [
+        "function.coordinate"
+      ],
+      "description": "18.1 函数的概念，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX8U018P059Q01",
+        "JDX8U018P064Q05"
+      ],
+      "question_versions": {
+        "JDX8U018P059Q01": "JDX8U018P059Q01@snapshot:d463e1efff2e1ff16e80",
+        "JDX8U018P064Q05": "JDX8U018P064Q05@snapshot:287addb96d0c7aa1c0d4"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G8-06",
+      "title": "8年级·18.2 正比例函数·短练",
+      "grade": 8,
+      "node_ids": [
+        "function.linear-fn"
+      ],
+      "description": "18.2 正比例函数，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX8U018P065Q01",
+        "JDX8U018P068Q04"
+      ],
+      "question_versions": {
+        "JDX8U018P065Q01": "JDX8U018P065Q01@snapshot:c168961360578aa157e6",
+        "JDX8U018P068Q04": "JDX8U018P068Q04@snapshot:c4fa04b762f3c75483c8"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G8-07",
+      "title": "8年级·17.5 一元二次方程根与系数的关系·专题",
+      "grade": 8,
+      "node_ids": [
+        "equation.quadratic"
+      ],
+      "description": "17.5 一元二次方程根与系数的关系，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX8U017P056Q01",
+        "JDX8U017P056Q07-02",
+        "JDX8U017P057Q07",
+        "JDX8U017P058Q06"
+      ],
+      "question_versions": {
+        "JDX8U017P056Q01": "JDX8U017P056Q01@snapshot:bcb36342d7c7ded0f830",
+        "JDX8U017P056Q07-02": "JDX8U017P056Q07-02@snapshot:bc69dc19a7d6ecd8653a",
+        "JDX8U017P057Q07": "JDX8U017P057Q07@snapshot:4a04b171f8cc58832d29",
+        "JDX8U017P058Q06": "JDX8U017P058Q06@snapshot:837391cb929206c91fdb"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G8-08",
+      "title": "8年级·18.3 反比例函数·专题",
+      "grade": 8,
+      "node_ids": [
+        "function.inverse"
+      ],
+      "description": "18.3 反比例函数，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX8U018P069Q01",
+        "JDX8U018P070Q01",
+        "JDX8U018P070Q08",
+        "JDX8U018P072Q02"
+      ],
+      "question_versions": {
+        "JDX8U018P069Q01": "JDX8U018P069Q01@snapshot:832321a8433bf886377f",
+        "JDX8U018P070Q01": "JDX8U018P070Q01@snapshot:e3330388c9beca57b9e9",
+        "JDX8U018P070Q08": "JDX8U018P070Q08@snapshot:49823209070897c55703",
+        "JDX8U018P072Q02": "JDX8U018P072Q02@snapshot:410b7815d3c5772d711e"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G8-09",
+      "title": "8年级·19.9 勾股定理·专题",
+      "grade": 8,
+      "node_ids": [
+        "geometry.geometry-method"
+      ],
+      "description": "19.9 勾股定理，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX8U019P101Q02",
+        "JDX8U019P104Q02",
+        "JDX8U019P101Q08",
+        "JDX8U019P114Q01"
+      ],
+      "question_versions": {
+        "JDX8U019P101Q02": "JDX8U019P101Q02@snapshot:55c0cf16ce43d17680f7",
+        "JDX8U019P104Q02": "JDX8U019P104Q02@snapshot:47a9005769f682cb622f",
+        "JDX8U019P114Q01": "JDX8U019P114Q01@snapshot:7d70349527af6248402b",
+        "JDX8U019P101Q08": "JDX8U019P101Q08@snapshot:b3c5c3c811449e1cb15f"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G8-10",
+      "title": "8年级·20.3 一次函数的性质·专题",
+      "grade": 8,
+      "node_ids": [
+        "function.linear-fn"
+      ],
+      "description": "20.3 一次函数的性质，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX8L020P016Q01",
+        "JDX8L020P016Q09",
+        "JDX8L020P018Q02",
+        "JDX8L020P020Q02"
+      ],
+      "question_versions": {
+        "JDX8L020P016Q01": "JDX8L020P016Q01@snapshot:ad8c1e94a74ea2a7f27f",
+        "JDX8L020P016Q09": "JDX8L020P016Q09@snapshot:7557daf50d0031a7dbf9",
+        "JDX8L020P018Q02": "JDX8L020P018Q02@snapshot:a7ea8c2661d6e1a6f21f",
+        "JDX8L020P020Q02": "JDX8L020P020Q02@snapshot:0f31439057d0b196fd31"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G8-11",
+      "title": "8年级·方程与函数与几何综合A·综合",
+      "grade": 8,
+      "node_ids": [
+        "equation.parameter",
+        "function.coordinate",
+        "geometry.geometry-method",
+        "equation.structured",
+        "geometry.quadrilaterals"
+      ],
+      "description": "方程与函数与几何综合A，6题；预计35分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 35,
+      "ids": [
+        "JDX8U017P047Q04",
+        "JDX8U018P060Q01",
+        "JDX8U019P097Q02",
+        "JDX8L021P048Q01",
+        "JDX8U018P060Q02",
+        "JDX8L022P097Q04"
+      ],
+      "question_versions": {
+        "JDX8U017P047Q04": "JDX8U017P047Q04@snapshot:c6e4bfe877e09067a9ce",
+        "JDX8U018P060Q01": "JDX8U018P060Q01@snapshot:5ffea1fec66e70840919",
+        "JDX8U019P097Q02": "JDX8U019P097Q02@snapshot:d1d6c96e5d15d04be380",
+        "JDX8L021P048Q01": "JDX8L021P048Q01@snapshot:d91662fec9ecd8fde2b6",
+        "JDX8U018P060Q02": "JDX8U018P060Q02@snapshot:6e6bbfeb634b0502d955",
+        "JDX8L022P097Q04": "JDX8L022P097Q04@snapshot:207addfde3e6e19a0f75"
+      },
+      "level": "专题",
+      "practice_kind": "综合"
+    },
+    {
+      "id": "PRESET-G8-12",
+      "title": "8年级·方程与函数与几何综合B·综合",
+      "grade": 8,
+      "node_ids": [
+        "equation.parameter",
+        "function.coordinate",
+        "geometry.geometry-method",
+        "equation.structured",
+        "geometry.quadrilaterals"
+      ],
+      "description": "方程与函数与几何综合B，6题；预计35分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 35,
+      "ids": [
+        "JDX8U017P047Q03",
+        "JDX8U018P059Q07",
+        "JDX8U019P097Q03",
+        "JDX8L021P048Q02",
+        "JDX8U018P060Q03",
+        "JDX8L022P097Q03"
+      ],
+      "question_versions": {
+        "JDX8U017P047Q03": "JDX8U017P047Q03@snapshot:61e12bf005959769f23f",
+        "JDX8U018P059Q07": "JDX8U018P059Q07@snapshot:a76c46f351f80f757b91",
+        "JDX8U019P097Q03": "JDX8U019P097Q03@snapshot:e7d21b687391951612f2",
+        "JDX8L021P048Q02": "JDX8L021P048Q02@snapshot:31175b463a9ab6a7657b",
+        "JDX8U018P060Q03": "JDX8U018P060Q03@snapshot:1501386bc8075da0445b",
+        "JDX8L022P097Q03": "JDX8L022P097Q03@snapshot:4179ed23125cbfc032c5"
+      },
+      "level": "专题",
+      "practice_kind": "综合"
+    },
+    {
+      "id": "PRESET-G9-03",
+      "title": "9年级·24.1 放缩与相似形·短练",
+      "grade": 9,
+      "node_ids": [
+        "geometry.similarity"
+      ],
+      "description": "24.1 放缩与相似形，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX9A024P010Q01",
+        "JDX9A024P010Q08"
+      ],
+      "question_versions": {
+        "JDX9A024P010Q01": "JDX9A024P010Q01@snapshot:da397a37f15b03135229",
+        "JDX9A024P010Q08": "JDX9A024P010Q08@snapshot:14618ee0472c564776f0"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G9-04",
+      "title": "9年级·25.1 锐角的三角比的意义·短练",
+      "grade": 9,
+      "node_ids": [
+        "geometry.trig-geo"
+      ],
+      "description": "25.1 锐角的三角比的意义，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX9A025P037Q01",
+        "JDX9A025P037Q05"
+      ],
+      "question_versions": {
+        "JDX9A025P037Q01": "JDX9A025P037Q01@snapshot:5ae6a7e759014a215486",
+        "JDX9A025P037Q05": "JDX9A025P037Q05@snapshot:e9892ff2e8cf16477979"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G9-05",
+      "title": "9年级·27.4 直线与圆的位置关系·短练",
+      "grade": 9,
+      "node_ids": [
+        "geometry.circle"
+      ],
+      "description": "27.4 直线与圆的位置关系，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX9A027P079Q01",
+        "JDX9A027P083Q02"
+      ],
+      "question_versions": {
+        "JDX9A027P079Q01": "JDX9A027P079Q01@snapshot:c44a0a2454e290b0505a",
+        "JDX9A027P083Q02": "JDX9A027P083Q02@snapshot:0dde5bbe56d4e1d65965"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G9-06",
+      "title": "9年级·28.5 表示一组数据分布的量／28.6 统计实习·短练",
+      "grade": 9,
+      "node_ids": [
+        "statistics.data"
+      ],
+      "description": "28.5 表示一组数据分布的量／28.6 统计实习，2题；预计8分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 8,
+      "ids": [
+        "JDX9A028P100Q01",
+        "JDX9A028P102Q04"
+      ],
+      "question_versions": {
+        "JDX9A028P100Q01": "JDX9A028P100Q01@snapshot:c9e05317cfbcf7e5d172",
+        "JDX9A028P102Q04": "JDX9A028P102Q04@snapshot:5628c4e01bd1672fd923"
+      },
+      "level": "基础",
+      "practice_kind": "短练"
+    },
+    {
+      "id": "PRESET-G9-07",
+      "title": "9年级·24.2 比例线段·专题",
+      "grade": 9,
+      "node_ids": [
+        "geometry.similarity"
+      ],
+      "description": "24.2 比例线段，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX9A024P011Q01",
+        "JDX9A024P011Q07",
+        "JDX9A024P012Q05",
+        "JDX9A024P013Q07"
+      ],
+      "question_versions": {
+        "JDX9A024P011Q01": "JDX9A024P011Q01@snapshot:8f1639f6833eb3fb4962",
+        "JDX9A024P011Q07": "JDX9A024P011Q07@snapshot:988303270e9aa8fbf365",
+        "JDX9A024P012Q05": "JDX9A024P012Q05@snapshot:7b9898874b5d9273dbb1",
+        "JDX9A024P013Q07": "JDX9A024P013Q07@snapshot:e55b1f9d094e71fac90e"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G9-08",
+      "title": "9年级·25.2 求锐角的三角比的值·专题",
+      "grade": 9,
+      "node_ids": [
+        "geometry.trig-geo"
+      ],
+      "description": "25.2 求锐角的三角比的值，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX9A025P038Q01",
+        "JDX9A025P038Q03-04",
+        "JDX9A025P039Q02",
+        "JDX9A025P039Q04-04"
+      ],
+      "question_versions": {
+        "JDX9A025P038Q01": "JDX9A025P038Q01@snapshot:3e2062906014c77dd6e1",
+        "JDX9A025P038Q03-04": "JDX9A025P038Q03-04@snapshot:27568a7fb1e6cbb8d95d",
+        "JDX9A025P039Q02": "JDX9A025P039Q02@snapshot:a83d2964ed32f24b05fc",
+        "JDX9A025P039Q04-04": "JDX9A025P039Q04-04@snapshot:43452374e782b0331a5a"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G9-09",
+      "title": "9年级·二次函数的一般式与图像·专题",
+      "grade": 9,
+      "node_ids": [
+        "function.quadratic-fn"
+      ],
+      "description": "二次函数的一般式与图像，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX9A026P052Q01",
+        "JDX9A026P052Q09",
+        "JDX9A026P053Q05",
+        "JDX9A026P054Q06"
+      ],
+      "question_versions": {
+        "JDX9A026P052Q01": "JDX9A026P052Q01@snapshot:fa18be9ee6d65afae766",
+        "JDX9A026P052Q09": "JDX9A026P052Q09@snapshot:63e10c1c8693774b5abc",
+        "JDX9A026P053Q05": "JDX9A026P053Q05@snapshot:ae86b0e0ed0a1c8f6941",
+        "JDX9A026P054Q06": "JDX9A026P054Q06@snapshot:c99d917158bfd9a581dd"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G9-10",
+      "title": "9年级·28.4 表示一组数据波动程度的量·专题",
+      "grade": 9,
+      "node_ids": [
+        "statistics.summary"
+      ],
+      "description": "28.4 表示一组数据波动程度的量，4题；预计20分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX9A028P096Q02",
+        "JDX9A028P097Q01",
+        "JDX9A028P099Q01",
+        "JDX9A028P099Q05"
+      ],
+      "question_versions": {
+        "JDX9A028P096Q02": "JDX9A028P096Q02@snapshot:0c28eaf5e19b91b8da83",
+        "JDX9A028P097Q01": "JDX9A028P097Q01@snapshot:4b155e4fe663edf3162e",
+        "JDX9A028P099Q01": "JDX9A028P099Q01@snapshot:989debe9613f0a23b672",
+        "JDX9A028P099Q05": "JDX9A028P099Q05@snapshot:f46699e02860698cbbad"
+      },
+      "level": "专题",
+      "practice_kind": "专题"
+    },
+    {
+      "id": "PRESET-G9-11",
+      "title": "9年级·几何与函数与统计综合A·综合",
+      "grade": 9,
+      "node_ids": [
+        "geometry.vectors",
+        "function.quadratic-fn",
+        "statistics.summary"
+      ],
+      "description": "几何与函数与统计综合A，6题；预计35分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 35,
+      "ids": [
+        "JDX9A024P033Q01",
+        "JDX9A026P052Q06",
+        "JDX9A028P095Q02",
+        "JDX9A024P033Q02",
+        "JDX9A026P052Q05",
+        "JDX9A028P095Q01"
+      ],
+      "question_versions": {
+        "JDX9A024P033Q01": "JDX9A024P033Q01@snapshot:f2cce6a01e648d695722",
+        "JDX9A026P052Q06": "JDX9A026P052Q06@snapshot:5977a310d36fb581a2bc",
+        "JDX9A028P095Q02": "JDX9A028P095Q02@snapshot:9e10cbd3b363a00c854a",
+        "JDX9A024P033Q02": "JDX9A024P033Q02@snapshot:f1c9123fa749d9697bf4",
+        "JDX9A026P052Q05": "JDX9A026P052Q05@snapshot:1fe6a0a8015e7f5e1552",
+        "JDX9A028P095Q01": "JDX9A028P095Q01@snapshot:042986f47d0fb36c4dfc"
+      },
+      "level": "专题",
+      "practice_kind": "综合"
+    },
+    {
+      "id": "PRESET-G9-12",
+      "title": "9年级·几何与函数与统计综合B·综合",
+      "grade": 9,
+      "node_ids": [
+        "geometry.vectors",
+        "function.quadratic-fn",
+        "statistics.summary"
+      ],
+      "description": "几何与函数与统计综合B，6题；预计35分钟，可分次完成。沿用既有完整解法，时长为规划估计。",
+      "estimated_minutes": 35,
+      "ids": [
+        "JDX9A024P032Q08-02",
+        "JDX9A026P052Q07",
+        "JDX9A028P096Q03",
+        "JDX9A024P033Q03",
+        "JDX9A026P052Q04",
+        "JDX9A028P094Q02"
+      ],
+      "question_versions": {
+        "JDX9A024P032Q08-02": "JDX9A024P032Q08-02@snapshot:4b0752151c2207b4486f",
+        "JDX9A026P052Q07": "JDX9A026P052Q07@snapshot:54393b2e53834a93b060",
+        "JDX9A028P096Q03": "JDX9A028P096Q03@snapshot:cc16fd02f516b1b7a215",
+        "JDX9A024P033Q03": "JDX9A024P033Q03@snapshot:441985980a88233bfb1b",
+        "JDX9A026P052Q04": "JDX9A026P052Q04@snapshot:ba7a23820491d201c003",
+        "JDX9A028P094Q02": "JDX9A028P094Q02@snapshot:270b144a6849b6425389"
+      },
+      "level": "专题",
+      "practice_kind": "综合"
+    },
+    {
+      "id": "PILOT-G6-CALC-01",
+      "title": "6年级·有理数乘法",
+      "grade": 6,
+      "ids": [
+        "JDX6L005P033Q01-02",
+        "JDX6L005P033Q01-03",
+        "JDX6L005P033Q02-02",
+        "JDX6L005P033Q03-01"
+      ],
+      "question_versions": {
+        "JDX6L005P033Q01-02": "JDX6L005P033Q01-02@snapshot:73245c30e4383c957eec",
+        "JDX6L005P033Q01-03": "JDX6L005P033Q01-03@snapshot:de7bb1c60a1d9d5c4c2d",
+        "JDX6L005P033Q02-02": "JDX6L005P033Q02-02@snapshot:c0fb2f9a6c105d9766b4",
+        "JDX6L005P033Q03-01": "JDX6L005P033Q03-01@snapshot:9b3122d01a366dee679b"
+      },
+      "node_ids": [
+        "number.arithmetic"
+      ],
+      "description": "有理数乘法，4题；预计12分钟（编辑估计，可分次）。",
+      "estimated_minutes": 12,
+      "objective_level": "基础达标",
+      "practice_kind": "短练",
+      "scope_note": "编辑目标层级与用时，非实测难度；以题面和先修知识判断是否适合。"
+    },
+    {
+      "id": "PILOT-G6-TOPIC-01",
+      "title": "6年级·素数与合数辨析",
+      "grade": 6,
+      "ids": [
+        "JDX6U001P019Q03",
+        "JDX6U001P019Q04",
+        "JDX6U001P019Q05",
+        "JDX6U001P019Q07"
+      ],
+      "question_versions": {
+        "JDX6U001P019Q03": "JDX6U001P019Q03@snapshot:e62650e972f953249719",
+        "JDX6U001P019Q04": "JDX6U001P019Q04@snapshot:42d2f98cea233582d948",
+        "JDX6U001P019Q05": "JDX6U001P019Q05@snapshot:e50474332424168dea07",
+        "JDX6U001P019Q07": "JDX6U001P019Q07@snapshot:beccfe0968f738659f50"
+      },
+      "node_ids": [
+        "number.divisors"
+      ],
+      "description": "素数与合数辨析，4题；预计12分钟（编辑估计，可分次）。",
+      "estimated_minutes": 12,
+      "objective_level": "基础达标",
+      "practice_kind": "专题",
+      "scope_note": "编辑目标层级与用时，非实测难度；以题面和先修知识判断是否适合。"
+    },
+    {
+      "id": "PILOT-G7-CALC-01",
+      "title": "7年级·平方差公式连续运算",
+      "grade": 7,
+      "ids": [
+        "JDX7U009P042Q03",
+        "JDX7U009P042Q04",
+        "JDX7U009P042Q06",
+        "JDX7U009P042Q07"
+      ],
+      "question_versions": {
+        "JDX7U009P042Q03": "JDX7U009P042Q03@snapshot:d97b2fc1ff78a06ad3d0",
+        "JDX7U009P042Q04": "JDX7U009P042Q04@snapshot:9d1b67dbd14c6403c1c5",
+        "JDX7U009P042Q06": "JDX7U009P042Q06@snapshot:68f011adff84048f24ff",
+        "JDX7U009P042Q07": "JDX7U009P042Q07@snapshot:3e52f245503f14ca9c59"
+      },
+      "node_ids": [
+        "number.polynomial"
+      ],
+      "description": "平方差公式连续运算，4题；预计20分钟（编辑估计，可分次）。",
+      "estimated_minutes": 20,
+      "objective_level": "熟练运用",
+      "practice_kind": "短练",
+      "scope_note": "编辑目标层级与用时，非实测难度；以题面和先修知识判断是否适合。"
+    },
+    {
+      "id": "PILOT-G7-TOPIC-01",
+      "title": "7年级·分式基本性质与符号变形",
+      "grade": 7,
+      "ids": [
+        "JDX7U010P080Q01",
+        "JDX7U010P080Q02",
+        "JDX7U010P080Q04-01",
+        "JDX7U010P080Q04-02"
+      ],
+      "question_versions": {
+        "JDX7U010P080Q01": "JDX7U010P080Q01@snapshot:a782ad709d1daebfab3b",
+        "JDX7U010P080Q02": "JDX7U010P080Q02@snapshot:65a1dc42fcce25e226f0",
+        "JDX7U010P080Q04-01": "JDX7U010P080Q04-01@snapshot:a2c6e560398347aab60f",
+        "JDX7U010P080Q04-02": "JDX7U010P080Q04-02@snapshot:d66511af29b7e9c2fb4c"
+      },
+      "node_ids": [
+        "number.fraction"
+      ],
+      "description": "分式基本性质与符号变形，4题；预计15分钟（编辑估计，可分次）。",
+      "estimated_minutes": 15,
+      "objective_level": "基础达标",
+      "practice_kind": "专题",
+      "scope_note": "编辑目标层级与用时，非实测难度；以题面和先修知识判断是否适合。"
+    },
+    {
+      "id": "PILOT-G8-CALC-01",
+      "title": "8年级·二次根式加减运算",
+      "grade": 8,
+      "ids": [
+        "JDX8U016P020Q01-01",
+        "JDX8U016P020Q01-02",
+        "JDX8U016P020Q01-03",
+        "JDX8U016P020Q01-04"
+      ],
+      "question_versions": {
+        "JDX8U016P020Q01-01": "JDX8U016P020Q01-01@snapshot:6e545c69ea9fc3d4ca8b",
+        "JDX8U016P020Q01-02": "JDX8U016P020Q01-02@snapshot:5528a895a2bfb388de11",
+        "JDX8U016P020Q01-03": "JDX8U016P020Q01-03@snapshot:1c2043f027ab4f73bce2",
+        "JDX8U016P020Q01-04": "JDX8U016P020Q01-04@snapshot:946a5ab12ae84955b370"
+      },
+      "node_ids": [
+        "number.radical"
+      ],
+      "description": "二次根式加减运算，4题；预计20分钟（编辑估计，可分次）。",
+      "estimated_minutes": 20,
+      "objective_level": "熟练运用",
+      "practice_kind": "短练",
+      "scope_note": "编辑目标层级与用时，非实测难度；以题面和先修知识判断是否适合。"
+    },
+    {
+      "id": "PILOT-G8-TOPIC-01",
+      "title": "8年级·正比例关系与表达式",
+      "grade": 8,
+      "ids": [
+        "JDX8U018P065Q03",
+        "JDX8U018P065Q04",
+        "JDX8U018P065Q06",
+        "JDX8U018P065Q07"
+      ],
+      "question_versions": {
+        "JDX8U018P065Q03": "JDX8U018P065Q03@snapshot:fb8ea94c1dc80ba1eeab",
+        "JDX8U018P065Q04": "JDX8U018P065Q04@snapshot:59f1d070015eb0f65ade",
+        "JDX8U018P065Q06": "JDX8U018P065Q06@snapshot:5c36b4b2172fa594f515",
+        "JDX8U018P065Q07": "JDX8U018P065Q07@snapshot:ad1e15d7b6c1117fe635"
+      },
+      "node_ids": [
+        "function.linear-fn"
+      ],
+      "description": "正比例关系与表达式，4题；预计20分钟（编辑估计，可分次）。",
+      "estimated_minutes": 20,
+      "objective_level": "熟练运用",
+      "practice_kind": "专题",
+      "scope_note": "编辑目标层级与用时，非实测难度；以题面和先修知识判断是否适合。"
+    },
+    {
+      "id": "PILOT-G9-CALC-01",
+      "title": "9年级·特殊角三角比数值计算",
+      "grade": 9,
+      "ids": [
+        "JDX9A025P038Q03-01",
+        "JDX9A025P038Q03-02",
+        "JDX9A025P038Q03-03",
+        "JDX9A025P038Q04-01"
+      ],
+      "question_versions": {
+        "JDX9A025P038Q03-01": "JDX9A025P038Q03-01@snapshot:583aec3088d1ec10b722",
+        "JDX9A025P038Q03-02": "JDX9A025P038Q03-02@snapshot:78c7e55ad7c315918955",
+        "JDX9A025P038Q03-03": "JDX9A025P038Q03-03@snapshot:c0e6601f6dbe349bdce9",
+        "JDX9A025P038Q04-01": "JDX9A025P038Q04-01@snapshot:c66a91ba809b01e6d4aa"
+      },
+      "node_ids": [
+        "geometry.trig-geo"
+      ],
+      "description": "特殊角三角比数值计算，4题；预计20分钟（编辑估计，可分次）。",
+      "estimated_minutes": 20,
+      "objective_level": "熟练运用",
+      "practice_kind": "短练",
+      "scope_note": "编辑目标层级与用时，非实测难度；以题面和先修知识判断是否适合。"
+    },
+    {
+      "id": "PILOT-G9-TOPIC-01",
+      "title": "9年级·二次函数对称轴与顶点",
+      "grade": 9,
+      "ids": [
+        "JDX9A026P052Q02",
+        "JDX9A026P052Q03",
+        "JDX9A026P052Q08",
+        "JDX9A026P052Q10"
+      ],
+      "question_versions": {
+        "JDX9A026P052Q02": "JDX9A026P052Q02@snapshot:943f68f89b25b4fa6362",
+        "JDX9A026P052Q03": "JDX9A026P052Q03@snapshot:4e634a976737bba3aca9",
+        "JDX9A026P052Q08": "JDX9A026P052Q08@snapshot:32157b65e2f005801275",
+        "JDX9A026P052Q10": "JDX9A026P052Q10@snapshot:7469f154912186ef6df2"
+      },
+      "node_ids": [
+        "function.quadratic-fn"
+      ],
+      "description": "二次函数对称轴与顶点，4题；预计15分钟（编辑估计，可分次）。",
+      "estimated_minutes": 15,
+      "objective_level": "基础达标",
+      "practice_kind": "专题",
+      "scope_note": "编辑目标层级与用时，非实测难度；以题面和先修知识判断是否适合。"
+    },
+    {
+      "id": "G6-BASIC-01",
+      "title": "6年级周周练 · 第1次基础训练",
+      "grade": 6,
+      "ids": [
+        "JDX6L005P013Q04",
+        "JDX6L005P013Q05",
+        "JDX6L005P013Q07",
+        "JDX6L005P021Q03"
+      ],
+      "question_versions": {
+        "JDX6L005P013Q04": "JDX6L005P013Q04@snapshot:0b5df5ae33b06795c9c2",
+        "JDX6L005P013Q05": "JDX6L005P013Q05@snapshot:a5d08d60657bca598c10",
+        "JDX6L005P013Q07": "JDX6L005P013Q07@snapshot:2ac2a80cc5dae881fd48",
+        "JDX6L005P021Q03": "JDX6L005P021Q03@snapshot:b78b1ebd56d702c9d5b7"
+      },
+      "node_ids": [
+        "number.arithmetic"
+      ],
+      "description": "编辑预计20分钟，4题；训练次序，不是开学第N周 第几次训练表示系列顺序，不代表学校周次；预计用时为编辑建议。",
+      "estimated_minutes": 20,
+      "scene": "weekly",
+      "term": "第一学期",
+      "series_id": "SYS-G6-T1-WEEKLY-01",
+      "round": 1,
+      "practice_kind": "短练",
+      "scope_note": "已考范围参考，非全国统一进度；P9普通线；来源书学期不是学校进度；第几次训练，不对应学校开学第几周。"
+    },
+    {
+      "id": "G6-BASIC-02",
+      "title": "6年级周周练 · 第2次基础训练",
+      "grade": 6,
+      "ids": [
+        "JDX6L005P018Q06-03",
+        "JDX6L005P018Q06-04",
+        "JDX6L005P018Q06-05",
+        "JDX6L005P018Q06-06"
+      ],
+      "question_versions": {
+        "JDX6L005P018Q06-03": "JDX6L005P018Q06-03@snapshot:554fc66792722246ef21",
+        "JDX6L005P018Q06-04": "JDX6L005P018Q06-04@snapshot:6a6e34d9562f4017035c",
+        "JDX6L005P018Q06-05": "JDX6L005P018Q06-05@snapshot:a464d6e890861ce07e87",
+        "JDX6L005P018Q06-06": "JDX6L005P018Q06-06@snapshot:e8fd211dd4d94c476018"
+      },
+      "node_ids": [
+        "number.arithmetic"
+      ],
+      "description": "编辑预计20分钟，4题；训练次序，不是开学第N周 第几次训练表示系列顺序，不代表学校周次；预计用时为编辑建议。",
+      "estimated_minutes": 20,
+      "scene": "weekly",
+      "term": "第一学期",
+      "series_id": "SYS-G6-T1-WEEKLY-01",
+      "round": 2,
+      "practice_kind": "短练",
+      "scope_note": "已考范围参考，非全国统一进度；P9普通线；来源书学期不是学校进度；第几次训练，不对应学校开学第几周。"
+    },
+    {
+      "id": "G6-BASIC-03",
+      "title": "6年级周周练 · 第3次基础训练",
+      "grade": 6,
+      "ids": [
+        "JDX6L005P021Q07-03",
+        "JDX6L005P033Q01-04",
+        "JDX6L005P033Q02-03",
+        "JDX6L005P033Q02-04"
+      ],
+      "question_versions": {
+        "JDX6L005P021Q07-03": "JDX6L005P021Q07-03@snapshot:faf18360106f3188d5c5",
+        "JDX6L005P033Q01-04": "JDX6L005P033Q01-04@snapshot:6e5e8c0ee29494406cec",
+        "JDX6L005P033Q02-03": "JDX6L005P033Q02-03@snapshot:5c37ffa9ebd866368b4e",
+        "JDX6L005P033Q02-04": "JDX6L005P033Q02-04@snapshot:172a8f52ee3dc0456e89"
+      },
+      "node_ids": [
+        "number.arithmetic"
+      ],
+      "description": "编辑预计20分钟，4题；训练次序，不是开学第N周 第几次训练表示系列顺序，不代表学校周次；预计用时为编辑建议。",
+      "estimated_minutes": 20,
+      "scene": "weekly",
+      "term": "第一学期",
+      "series_id": "SYS-G6-T1-WEEKLY-01",
+      "round": 3,
+      "practice_kind": "短练",
+      "scope_note": "已考范围参考，非全国统一进度；P9普通线；来源书学期不是学校进度；第几次训练，不对应学校开学第几周。"
+    },
+    {
+      "id": "G6-BASIC-04",
+      "title": "6年级周周练 · 第4次基础训练",
+      "grade": 6,
+      "ids": [
+        "JDX6U001P011Q02",
+        "JDX6U001P011Q05",
+        "JDX6U001P011Q07",
+        "JDX6U001P019Q10"
+      ],
+      "question_versions": {
+        "JDX6U001P011Q02": "JDX6U001P011Q02@snapshot:3b8445252c6831533dbc",
+        "JDX6U001P011Q05": "JDX6U001P011Q05@snapshot:d7643ba6a9896aff7f28",
+        "JDX6U001P011Q07": "JDX6U001P011Q07@snapshot:eb25d0518ca23184d190",
+        "JDX6U001P019Q10": "JDX6U001P019Q10@snapshot:9f18f34976dc9b84f74f"
+      },
+      "node_ids": [
+        "number.divisors"
+      ],
+      "description": "编辑预计20分钟，4题；训练次序，不是开学第N周 第几次训练表示系列顺序，不代表学校周次；预计用时为编辑建议。",
+      "estimated_minutes": 20,
+      "scene": "weekly",
+      "term": "第一学期",
+      "series_id": "SYS-G6-T1-WEEKLY-01",
+      "round": 4,
+      "practice_kind": "短练",
+      "scope_note": "已考范围参考，非全国统一进度；P9普通线；来源书学期不是学校进度；第几次训练，不对应学校开学第几周。"
+    },
+    {
+      "id": "G6-T1-MID-P9REF-01",
+      "title": "6年级第一学期期中检测 · 普通线已考范围",
+      "grade": 6,
+      "ids": [
+        "JDX6L005P012Q02",
+        "JDX6L005P013Q01",
+        "JDX6L005P013Q02",
+        "JDX6L005P013Q03",
+        "JDX6L005P015Q02",
+        "JDX6L005P018Q03",
+        "JDX6U001P011Q03",
+        "JDX6U001P011Q04",
+        "JDX6L005P012Q04",
+        "JDX6L005P012Q05",
+        "JDX6L005P018Q04",
+        "JDX6L005P018Q05",
+        "JDX6L005P018Q06-01",
+        "JDX6L005P018Q06-02",
+        "JDX6L005P026Q06",
+        "JDX6L005P026Q07",
+        "JDX6U001P011Q06",
+        "JDX6U001P029Q06",
+        "JDX6L005P021Q07-01",
+        "JDX6L005P032Q01",
+        "JDX6L005P021Q07-06",
+        "JDX6L005P033Q03-02",
+        "JDX6L005P015Q03",
+        "JDX6L005P015Q05",
+        "JDX6U001P013Q03",
+        "JDX6U001P013Q04",
+        "JDX6U001P014Q03"
+      ],
+      "question_versions": {
+        "JDX6L005P012Q02": "JDX6L005P012Q02@snapshot:128b89eff877e21db288",
+        "JDX6L005P013Q01": "JDX6L005P013Q01@snapshot:3cc0e8ac10ee02ed5fb3",
+        "JDX6L005P013Q02": "JDX6L005P013Q02@snapshot:8497d6910476145d5ed6",
+        "JDX6L005P013Q03": "JDX6L005P013Q03@snapshot:0eda613d1fb69c8b7509",
+        "JDX6L005P015Q02": "JDX6L005P015Q02@snapshot:70d3bae2f25bae485cb8",
+        "JDX6L005P018Q03": "JDX6L005P018Q03@snapshot:5b1ae1cbf50e933a1c53",
+        "JDX6U001P011Q03": "JDX6U001P011Q03@snapshot:c0924347b8d196c23ebb",
+        "JDX6U001P011Q04": "JDX6U001P011Q04@snapshot:e55a01afcf6c354cc135",
+        "JDX6L005P012Q04": "JDX6L005P012Q04@snapshot:4787754f90c28fab4c0d",
+        "JDX6L005P012Q05": "JDX6L005P012Q05@snapshot:d11fe6334a4da068f33b",
+        "JDX6L005P018Q04": "JDX6L005P018Q04@snapshot:5b15c05db85be2193d60",
+        "JDX6L005P018Q05": "JDX6L005P018Q05@snapshot:babf62967f1c51bf28ac",
+        "JDX6L005P018Q06-01": "JDX6L005P018Q06-01@snapshot:5eea843e3fc95258b6d8",
+        "JDX6L005P018Q06-02": "JDX6L005P018Q06-02@snapshot:90fcab052f94131c1e2d",
+        "JDX6L005P026Q06": "JDX6L005P026Q06@snapshot:a773a38236c2d66e304e",
+        "JDX6L005P026Q07": "JDX6L005P026Q07@snapshot:189515ce857a816b517b",
+        "JDX6U001P011Q06": "JDX6U001P011Q06@snapshot:dfa611b29e9b4f2a9777",
+        "JDX6L005P021Q07-01": "JDX6L005P021Q07-01@snapshot:1982e9feca371cc4691d",
+        "JDX6L005P021Q07-06": "JDX6L005P021Q07-06@snapshot:823fdf2034a397f614be",
+        "JDX6L005P033Q03-02": "JDX6L005P033Q03-02@snapshot:002706b853af30dabc49",
+        "JDX6L005P015Q03": "JDX6L005P015Q03@snapshot:cff779da8578c103b917",
+        "JDX6L005P015Q05": "JDX6L005P015Q05@snapshot:24ac014c996bbcd4e81d",
+        "JDX6U001P013Q03": "JDX6U001P013Q03@snapshot:ea89377ea00863828bbc",
+        "JDX6U001P013Q04": "JDX6U001P013Q04@snapshot:f8376bd4e29877de011d",
+        "JDX6U001P014Q03": "JDX6U001P014Q03@snapshot:7cfd7f3f112e808c6281",
+        "JDX6U001P029Q06": "JDX6U001P029Q06@snapshot:6bc1d8da530311236c84",
+        "JDX6L005P032Q01": "JDX6L005P032Q01@snapshot:c271adbef4c85a056bf2"
+      },
+      "node_ids": [
+        "number.arithmetic",
+        "number.divisors",
+        "number.divisibility"
+      ],
+      "estimated_minutes": 90,
+      "scene": "midterm",
+      "term": "第一学期",
+      "total_points": 100,
+      "point_values": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        8,
+        5,
+        3,
+        9,
+        5,
+        6,
+        8,
+        8
+      ],
+      "practice_kind": "综合",
+      "scope_note": "有理数、数轴绝对值、整除、公因数、规律与应用；本地普通线已考范围参考，非全国统一教学进度。",
+      "description": "27道完整题，100分。范围为有理数、数轴绝对值、整除、公因数、规律与应用；普通线已考范围参考，非全国统一教学进度。90分钟为编辑建议，非学校实测时长。"
+    },
+    {
+      "id": "EXP-G6-01",
+      "title": "6年级·有理数加减混合运算",
+      "grade": 6,
+      "node_ids": [
+        "number.arithmetic"
+      ],
+      "description": "6年级·有理数加减混合运算，4题；预计20分钟，编辑建议非实测。 先修：正负数与相反数；有理数加减法则；小数与带分数运算、去括号和加法交换结合律。 层级依据：以直接识别/单规则运用为主；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX6L005P021Q07-02",
+        "JDX6L005P022Q01-01",
+        "JDX6L005P022Q01-02",
+        "JDX6L005P022Q01-03"
+      ],
+      "question_versions": {
+        "JDX6L005P021Q07-02": "JDX6L005P021Q07-02@snapshot:7def3f63d4993a0ee8f3",
+        "JDX6L005P022Q01-01": "JDX6L005P022Q01-01@snapshot:9423ef23c8a206d16b7f",
+        "JDX6L005P022Q01-02": "JDX6L005P022Q01-02@snapshot:5c65484ebc285f2fb803",
+        "JDX6L005P022Q01-03": "JDX6L005P022Q01-03@snapshot:1efb8b65e84f9820ba05"
+      },
+      "practice_kind": "短练",
+      "objective_level": "基础达标"
+    },
+    {
+      "id": "EXP-G6-02",
+      "title": "6年级·有理数减法",
+      "grade": 6,
+      "node_ids": [
+        "number.arithmetic"
+      ],
+      "description": "6年级·有理数减法，4题；预计20分钟，编辑建议非实测。 先修：有理数减法转加法；多层括号符号处理；小数与带分数通分及简便合并。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX6L005P028Q06",
+        "JDX6L005P027Q03-03",
+        "JDX6L005P028Q05",
+        "JDX6L005P028Q02"
+      ],
+      "question_versions": {
+        "JDX6L005P028Q06": "JDX6L005P028Q06@snapshot:dc3807138f7cc3cf2c74",
+        "JDX6L005P027Q03-03": "JDX6L005P027Q03-03@snapshot:03ac2685ac87049844ab",
+        "JDX6L005P028Q05": "JDX6L005P028Q05@snapshot:be48ecf4aae34b264613",
+        "JDX6L005P028Q02": "JDX6L005P028Q02@snapshot:7b173ef0a6655406b371"
+      },
+      "practice_kind": "短练",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G6-03",
+      "title": "6年级·有理数除法",
+      "grade": 6,
+      "node_ids": [
+        "number.arithmetic"
+      ],
+      "description": "6年级·有理数除法，4题；预计20分钟，编辑建议非实测。 先修：有理数除法符号法则；除以数转乘倒数；百分数、小数和带分数互化；连除顺序。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX6L005P040Q01-05",
+        "JDX6L005P040Q01-06",
+        "JDX6L005P040Q02-01",
+        "JDX6L005P040Q02-02"
+      ],
+      "question_versions": {
+        "JDX6L005P040Q01-05": "JDX6L005P040Q01-05@snapshot:28e934273638870843b5",
+        "JDX6L005P040Q01-06": "JDX6L005P040Q01-06@snapshot:d61d3dc1713791184845",
+        "JDX6L005P040Q02-01": "JDX6L005P040Q02-01@snapshot:e9474d5db3f9f0dc11e6",
+        "JDX6L005P040Q02-02": "JDX6L005P040Q02-02@snapshot:082aef254021a636f0bf"
+      },
+      "practice_kind": "短练",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G6-04",
+      "title": "6年级·短除法分解素因数",
+      "grade": 6,
+      "node_ids": [
+        "number.divisors"
+      ],
+      "description": "短除法分解素因数，4题；预计20分钟，编辑建议非实测。 先修：素数与合数定义；整除和乘法；短除法逐次选取素因数，分解到剩余商为素数。 层级依据：四题均为给定正整数21、34、60、100，用短除法直接分解素因数；练习相同基础算法，不涉及参数变形、去括号或多知识迁移。编辑目标层级，非实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX6U001P020Q06-01",
+        "JDX6U001P020Q06-02",
+        "JDX6U001P020Q06-03",
+        "JDX6U001P020Q06-04"
+      ],
+      "question_versions": {
+        "JDX6U001P020Q06-01": "JDX6U001P020Q06-01@snapshot:95b5eeeb5e45516adf50",
+        "JDX6U001P020Q06-02": "JDX6U001P020Q06-02@snapshot:2b412c0d0e7b3558a4d3",
+        "JDX6U001P020Q06-03": "JDX6U001P020Q06-03@snapshot:48dcb4242bfa656db7b9",
+        "JDX6U001P020Q06-04": "JDX6U001P020Q06-04@snapshot:ed5a5de5e3d80010de09"
+      },
+      "practice_kind": "专题",
+      "objective_level": "基础达标"
+    },
+    {
+      "id": "EXP-G6-05",
+      "title": "6年级·绝对值与数值关系·基础",
+      "grade": 6,
+      "node_ids": [
+        "number.arithmetic"
+      ],
+      "description": "6年级·绝对值与数值关系·基础，4题；预计20分钟，编辑建议非实测。 先修：相反数与绝对值定义；负分数比较；由绝对值求可能值；绝对值非负性与简单上界。 层级依据：以直接识别/单规则运用为主；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX6L005P019Q03",
+        "JDX6L005P019Q04",
+        "JDX6L005P018Q08",
+        "JDX6L005P019Q05"
+      ],
+      "question_versions": {
+        "JDX6L005P019Q03": "JDX6L005P019Q03@snapshot:4695477cffa9323d93a6",
+        "JDX6L005P019Q04": "JDX6L005P019Q04@snapshot:e576bbc44c6b6ba74419",
+        "JDX6L005P018Q08": "JDX6L005P018Q08@snapshot:92900f75c5030783433a",
+        "JDX6L005P019Q05": "JDX6L005P019Q05@snapshot:156386f6d8f4b3c98ad2"
+      },
+      "practice_kind": "专题",
+      "objective_level": "基础达标"
+    },
+    {
+      "id": "EXP-G6-06",
+      "title": "6年级·绝对值与数值关系·运用",
+      "grade": 6,
+      "node_ids": [
+        "number.arithmetic"
+      ],
+      "description": "6年级·绝对值与数值关系·运用，4题；预计20分钟，编辑建议非实测。 先修：绝对值非负性；绝对值之和为0；简单一次关系求值；数轴距离、正负分支；区间内恒成立条件。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX6L005P019Q06",
+        "JDX6L005P019Q07",
+        "JDX6L005P019Q08",
+        "JDX6L005P019Q09"
+      ],
+      "question_versions": {
+        "JDX6L005P019Q06": "JDX6L005P019Q06@snapshot:5340b63cbab9bc6bc803",
+        "JDX6L005P019Q07": "JDX6L005P019Q07@snapshot:b6da31735aee99ddaa05",
+        "JDX6L005P019Q08": "JDX6L005P019Q08@snapshot:8d7a3e9ef29a20ae5ba5",
+        "JDX6L005P019Q09": "JDX6L005P019Q09@snapshot:f85830ed0b0c70ad857f"
+      },
+      "practice_kind": "专题",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G7-01",
+      "title": "7年级·整数指数幂运算",
+      "grade": 7,
+      "node_ids": [
+        "number.powers"
+      ],
+      "description": "7年级·整数指数幂运算，4题；预计20分钟，编辑建议非实测。 先修：零指数与负整数指数；幂的运算法则；分式通分、乘除、约分与因式分解；分母和除数非零条件。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX7U010P121Q03-02",
+        "JDX7U010P121Q03-04",
+        "JDX7U010P118Q01-05",
+        "JDX7U010P121Q03-05"
+      ],
+      "question_versions": {
+        "JDX7U010P121Q03-02": "JDX7U010P121Q03-02@snapshot:cba8a35382bfe0bf390e",
+        "JDX7U010P121Q03-04": "JDX7U010P121Q03-04@snapshot:d8d7c595a6f86093ee4e",
+        "JDX7U010P118Q01-05": "JDX7U010P118Q01-05@snapshot:8d257215c9f22a2f9352",
+        "JDX7U010P121Q03-05": "JDX7U010P121Q03-05@snapshot:c481377d6eae032bcffe"
+      },
+      "practice_kind": "短练",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G7-02",
+      "title": "7年级·分式乘除运算",
+      "grade": 7,
+      "node_ids": [
+        "number.fraction"
+      ],
+      "description": "7年级·分式乘除运算，4题；预计20分钟，编辑建议非实测。 先修：整式因式分解（平方差、完全平方、提公因式）；分式乘除与约分；分母及除数非零条件。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX7U010P085Q05-01",
+        "JDX7U010P084Q05-05",
+        "JDX7U010P084Q05-01",
+        "JDX7U010P084Q05-02"
+      ],
+      "question_versions": {
+        "JDX7U010P085Q05-01": "JDX7U010P085Q05-01@snapshot:34ab0adc8f8510adfe09",
+        "JDX7U010P084Q05-05": "JDX7U010P084Q05-05@snapshot:49c13bda6cefc0e79e64",
+        "JDX7U010P084Q05-01": "JDX7U010P084Q05-01@snapshot:fda21a3f99d426199565",
+        "JDX7U010P084Q05-02": "JDX7U010P084Q05-02@snapshot:fa4b4b2f445b07907de2"
+      },
+      "practice_kind": "短练",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G7-03",
+      "title": "7年级·整式乘法与乘方计算",
+      "grade": 7,
+      "node_ids": [
+        "number.polynomial"
+      ],
+      "description": "7年级·整式乘法与乘方计算，4题；预计20分钟，编辑建议非实测。 先修：单项式乘方、幂的运算；单项式与多项式乘法、多项式展开及合并同类项。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX7U009P040Q01-02",
+        "JDX7U009P040Q01-01",
+        "JDX7U009P037Q10",
+        "JDX7U009P039Q06"
+      ],
+      "question_versions": {
+        "JDX7U009P040Q01-02": "JDX7U009P040Q01-02@snapshot:de6aaacba840593f39d5",
+        "JDX7U009P040Q01-01": "JDX7U009P040Q01-01@snapshot:959f4c76e2f59e94d98d",
+        "JDX7U009P037Q10": "JDX7U009P037Q10@snapshot:936270c7b9a2be04e38c",
+        "JDX7U009P039Q06": "JDX7U009P039Q06@snapshot:b419a5cedb4c6127f77f"
+      },
+      "practice_kind": "短练",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G7-04",
+      "title": "7年级·分式性质与约分",
+      "grade": 7,
+      "node_ids": [
+        "number.fraction"
+      ],
+      "description": "7年级·分式性质与约分，4题；预计20分钟，编辑建议非实测。 先修：分式基本性质；分子分母同时乘除非零式；符号变形；提取公因式与约分；原分母非零。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX7U010P080Q06-03",
+        "JDX7U010P080Q06-01",
+        "JDX7U010P080Q06-02",
+        "JDX7U010P080Q04-03"
+      ],
+      "question_versions": {
+        "JDX7U010P080Q06-03": "JDX7U010P080Q06-03@snapshot:a1bb64e5f731fef9a178",
+        "JDX7U010P080Q06-01": "JDX7U010P080Q06-01@snapshot:d51182c8bf14bf481369",
+        "JDX7U010P080Q06-02": "JDX7U010P080Q06-02@snapshot:fcc4901eedb3b38772a9",
+        "JDX7U010P080Q04-03": "JDX7U010P080Q04-03@snapshot:ebddfbc8b33b88242b1d"
+      },
+      "practice_kind": "专题",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G7-05",
+      "title": "7年级·完全平方公式·基础展开",
+      "grade": 7,
+      "node_ids": [
+        "number.polynomial"
+      ],
+      "description": "7年级·完全平方公式·基础展开，4题；预计20分钟，编辑建议非实测。 先修：二项式完全平方公式；符号和系数平方；单项式乘法；由和与积求平方和。 层级依据：以直接识别/单规则运用为主；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX7U009P044Q05-01",
+        "JDX7U009P044Q05-02",
+        "JDX7U009P044Q05-04",
+        "JDX7U009P052Q04-01"
+      ],
+      "question_versions": {
+        "JDX7U009P044Q05-01": "JDX7U009P044Q05-01@snapshot:21eef112976962b62f5b",
+        "JDX7U009P044Q05-02": "JDX7U009P044Q05-02@snapshot:afe8d6a601a2348b03a5",
+        "JDX7U009P044Q05-04": "JDX7U009P044Q05-04@snapshot:aad84ed35c2a43df5169",
+        "JDX7U009P052Q04-01": "JDX7U009P052Q04-01@snapshot:7366c69fb1f157394d92"
+      },
+      "practice_kind": "专题",
+      "objective_level": "基础达标"
+    },
+    {
+      "id": "EXP-G7-06",
+      "title": "7年级·完全平方公式·多项展开",
+      "grade": 7,
+      "node_ids": [
+        "number.polynomial"
+      ],
+      "description": "7年级·完全平方公式·多项展开，4题；预计20分钟，编辑建议非实测。 先修：完全平方公式；三项式平方展开或分组再平方；多项式乘法及交叉项合并。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX7U009P051Q02-01",
+        "JDX7U009P051Q02-02",
+        "JDX7U009P046Q03-01",
+        "JDX7U009P046Q03-02"
+      ],
+      "question_versions": {
+        "JDX7U009P051Q02-01": "JDX7U009P051Q02-01@snapshot:6693f3f1f6b5984fd661",
+        "JDX7U009P051Q02-02": "JDX7U009P051Q02-02@snapshot:ffa4465d778ade20cbda",
+        "JDX7U009P046Q03-01": "JDX7U009P046Q03-01@snapshot:55035bb007b63c6c7ddc",
+        "JDX7U009P046Q03-02": "JDX7U009P046Q03-02@snapshot:0f340e1a4f4e2b47c559"
+      },
+      "practice_kind": "专题",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G8-01",
+      "title": "8年级·根式乘除",
+      "grade": 8,
+      "node_ids": [
+        "number.radical"
+      ],
+      "description": "8年级·根式乘除，4题；预计20分钟，编辑建议非实测。 先修：算术平方根及被开方数非负条件；数值根式化简；根式乘除法；分数与带分数转换。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX8U016P023Q01-04",
+        "JDX8U016P023Q01-01",
+        "JDX8U016P023Q01-05",
+        "JDX8U016P023Q01-02"
+      ],
+      "question_versions": {
+        "JDX8U016P023Q01-04": "JDX8U016P023Q01-04@snapshot:e1e7dde67d8ab83408ec",
+        "JDX8U016P023Q01-01": "JDX8U016P023Q01-01@snapshot:d114647b68a36183f848",
+        "JDX8U016P023Q01-05": "JDX8U016P023Q01-05@snapshot:6e7d1752167709ccf6ad",
+        "JDX8U016P023Q01-02": "JDX8U016P023Q01-02@snapshot:7a7ec377f2ab35953d08"
+      },
+      "practice_kind": "短练",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G8-02",
+      "title": "8年级·根式混合运算",
+      "grade": 8,
+      "node_ids": [
+        "number.radical"
+      ],
+      "description": "8年级·根式混合运算，4题；预计20分钟，编辑建议非实测。 先修：字母根式的定义域与化简；根式乘除和分母有理化；整式乘法公式、幂与括号运算；必要的非负/非零条件。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX8U016P028Q01-01",
+        "JDX8U016P027Q04-01",
+        "JDX8U016P028Q01-02",
+        "JDX8U016P028Q01-03"
+      ],
+      "question_versions": {
+        "JDX8U016P028Q01-01": "JDX8U016P028Q01-01@snapshot:3377adf99a4f51fc3060",
+        "JDX8U016P027Q04-01": "JDX8U016P027Q04-01@snapshot:25768b690a26b7f31a21",
+        "JDX8U016P028Q01-02": "JDX8U016P028Q01-02@snapshot:0a03bed95922d3232730",
+        "JDX8U016P028Q01-03": "JDX8U016P028Q01-03@snapshot:972389b25c09aafc0928"
+      },
+      "practice_kind": "短练",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G8-03",
+      "title": "8年级·二项方程直接求解",
+      "grade": 8,
+      "node_ids": [
+        "equation.definition"
+      ],
+      "description": "8年级·二项方程直接求解，4题；预计20分钟，编辑建议非实测。 先修：方程等价变形；奇次方根唯一与偶次幂正负两根；整数乘方、开方和实数范围判定。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX8L021P042Q07-02",
+        "JDX8L021P042Q08-02",
+        "JDX8L021P042Q08-04",
+        "JDX8L021P042Q07-04"
+      ],
+      "question_versions": {
+        "JDX8L021P042Q07-02": "JDX8L021P042Q07-02@snapshot:582aa7f0abbe5e839803",
+        "JDX8L021P042Q08-02": "JDX8L021P042Q08-02@snapshot:bb62365dbf4c0d5b4496",
+        "JDX8L021P042Q08-04": "JDX8L021P042Q08-04@snapshot:8e9f2711277a8a75da36",
+        "JDX8L021P042Q07-04": "JDX8L021P042Q07-04@snapshot:0f7ceb46dae6e9da7556"
+      },
+      "practice_kind": "短练",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G8-04",
+      "title": "8年级·正比例关系进阶",
+      "grade": 8,
+      "node_ids": [
+        "function.linear-fn"
+      ],
+      "description": "8年级·正比例关系进阶，4题；预计20分钟，编辑建议非实测。 先修：正比例关系和比例系数；函数增量与数轴距离；指数等于1且系数非零；解二次方程筛参数；平方关系求正负根。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX8U018P065Q08",
+        "JDX8U018P066Q08",
+        "JDX8U018P068Q01",
+        "JDX8U018P065Q05"
+      ],
+      "question_versions": {
+        "JDX8U018P065Q08": "JDX8U018P065Q08@snapshot:7d331dea77c85d274798",
+        "JDX8U018P066Q08": "JDX8U018P066Q08@snapshot:5d231a5ae2d8f3d6813b",
+        "JDX8U018P068Q01": "JDX8U018P068Q01@snapshot:003aca17430aec779258",
+        "JDX8U018P065Q05": "JDX8U018P065Q05@snapshot:e6e95bf02b9fffbaf1a9"
+      },
+      "practice_kind": "专题",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G8-05",
+      "title": "8年级·二次方程概念与系数",
+      "grade": 8,
+      "node_ids": [
+        "equation.quadratic"
+      ],
+      "description": "8年级·二次方程概念与系数，4题；预计20分钟，编辑建议非实测。 先修：一元二次方程标准式及系数；方程根的代入；二次项系数非零；含根式的数值运算。 层级依据：以直接识别/单规则运用为主；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX8U017P035Q07",
+        "JDX8U017P035Q08",
+        "JDX8U017P035Q06",
+        "JDX8U017P035Q02"
+      ],
+      "question_versions": {
+        "JDX8U017P035Q07": "JDX8U017P035Q07@snapshot:fb983eb3ca8e23d3bd76",
+        "JDX8U017P035Q08": "JDX8U017P035Q08@snapshot:497c8c91a4add6f4eaf8",
+        "JDX8U017P035Q06": "JDX8U017P035Q06@snapshot:a535982315775564f875",
+        "JDX8U017P035Q02": "JDX8U017P035Q02@snapshot:05f17061a81d7e4be023"
+      },
+      "practice_kind": "专题",
+      "objective_level": "基础达标"
+    },
+    {
+      "id": "EXP-G8-06",
+      "title": "8年级·二次方程根与系数",
+      "grade": 8,
+      "node_ids": [
+        "equation.quadratic"
+      ],
+      "description": "8年级·二次方程根与系数，4题；预计20分钟，编辑建议非实测。 先修：一元二次方程根与系数关系；实根条件；整数根与因数约束；根的平移与由根构造方程；代数恒等变形。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX8U017P058Q04",
+        "JDX8U017P056Q07-01",
+        "JDX8U017P057Q02",
+        "JDX8U017P056Q02"
+      ],
+      "question_versions": {
+        "JDX8U017P058Q04": "JDX8U017P058Q04@snapshot:574035d20922106fe704",
+        "JDX8U017P056Q07-01": "JDX8U017P056Q07-01@snapshot:be16d40bd382ab296014",
+        "JDX8U017P057Q02": "JDX8U017P057Q02@snapshot:13f304c78c6ddd258a1e",
+        "JDX8U017P056Q02": "JDX8U017P056Q02@snapshot:5dd7b3b00370c482dff9"
+      },
+      "practice_kind": "专题",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G9-01",
+      "title": "9年级·三角比混合数值计算",
+      "grade": 9,
+      "node_ids": [
+        "geometry.trig-geo"
+      ],
+      "description": "9年级·三角比混合数值计算，4题；预计20分钟，编辑建议非实测。 先修：30°/45°/60°特殊角三角比；根式和分式运算、分母有理化；零指数与负整数指数。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX9A025P038Q04-04",
+        "JDX9A025P038Q04-03",
+        "JDX9A025P038Q04-02",
+        "JDX9A025P039Q04-01"
+      ],
+      "question_versions": {
+        "JDX9A025P038Q04-04": "JDX9A025P038Q04-04@snapshot:d2bd49e73be9c1c51597",
+        "JDX9A025P038Q04-03": "JDX9A025P038Q04-03@snapshot:f14d1feb049ffab753bb",
+        "JDX9A025P038Q04-02": "JDX9A025P038Q04-02@snapshot:4a8ecbe1e28433c1eee4",
+        "JDX9A025P039Q04-01": "JDX9A025P039Q04-01@snapshot:1b64345f88f16bf6c4d9"
+      },
+      "practice_kind": "短练",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G9-02",
+      "title": "9年级·向量表达式运算",
+      "grade": 9,
+      "node_ids": [
+        "geometry.vectors"
+      ],
+      "description": "9年级·向量表达式运算，4题；预计20分钟，编辑建议非实测。 先修：向量数乘、分配律和合并；向量等式移项；分数系数运算；含非零参数的表达式变形。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX9A024P032Q08-01",
+        "JDX9A024P033Q04",
+        "JDX9A024P033Q07",
+        "JDX9A024P033Q08"
+      ],
+      "question_versions": {
+        "JDX9A024P032Q08-01": "JDX9A024P032Q08-01@snapshot:fd201518b55fbe9eb3d2",
+        "JDX9A024P033Q04": "JDX9A024P033Q04@snapshot:b0d996a1cd63d110d979",
+        "JDX9A024P033Q07": "JDX9A024P033Q07@snapshot:23c995f2c3b3ee3e6144",
+        "JDX9A024P033Q08": "JDX9A024P033Q08@snapshot:a99dfb3e5b4b5c1ff3eb"
+      },
+      "practice_kind": "短练",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G9-03",
+      "title": "9年级·数据集中趋势计算",
+      "grade": 9,
+      "node_ids": [
+        "statistics.summary"
+      ],
+      "description": "9年级·数据集中趋势计算，4题；预计20分钟，编辑建议非实测。 先修：数据排序、频数表和累计频数；众数、中位数的定义；偶数个数据中位数的两项平均；表内数据独立读取。 层级依据：以直接识别/单规则运用为主；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX9A028P093Q02",
+        "JDX9A028P093Q03",
+        "JDX9A028P093Q04",
+        "JDX9A028P093Q06"
+      ],
+      "question_versions": {
+        "JDX9A028P093Q02": "JDX9A028P093Q02@snapshot:716c34a7e230c0013121",
+        "JDX9A028P093Q03": "JDX9A028P093Q03@snapshot:95030505b2fbc9851438",
+        "JDX9A028P093Q04": "JDX9A028P093Q04@snapshot:2673b5c5a486004a0c60",
+        "JDX9A028P093Q06": "JDX9A028P093Q06@snapshot:54fc542e3cd0b0228dcf"
+      },
+      "practice_kind": "短练",
+      "objective_level": "基础达标"
+    },
+    {
+      "id": "EXP-G9-04",
+      "title": "9年级·二次函数特征与平移",
+      "grade": 9,
+      "node_ids": [
+        "function.quadratic-fn"
+      ],
+      "description": "9年级·二次函数特征与平移，4题；预计20分钟，编辑建议非实测。 先修：二次函数一般式与顶点式互化（配方）；对称轴、增减性；抛物线平移的左右/上下规则。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX9A026P052Q11",
+        "JDX9A026P053Q03",
+        "JDX9A026P053Q04",
+        "JDX9A026P052Q12"
+      ],
+      "question_versions": {
+        "JDX9A026P052Q11": "JDX9A026P052Q11@snapshot:df7f7a21c757b96f7e0b",
+        "JDX9A026P053Q03": "JDX9A026P053Q03@snapshot:bab875ef39c98a390096",
+        "JDX9A026P053Q04": "JDX9A026P053Q04@snapshot:9c278f7cb4f724a186ae",
+        "JDX9A026P052Q12": "JDX9A026P052Q12@snapshot:470ecd2fbd374fa2b736"
+      },
+      "practice_kind": "专题",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "EXP-G9-05",
+      "title": "9年级·比例式·基础变形",
+      "grade": 9,
+      "node_ids": [
+        "geometry.similarity"
+      ],
+      "description": "9年级·比例式·基础变形，4题；预计20分钟，编辑建议非实测。 先修：比例基本性质；代数式移项和分式变形；非零分母条件；用比例求两数之比。 层级依据：以直接识别/单规则运用为主；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX9A024P011Q05-01",
+        "JDX9A024P011Q09-01",
+        "JDX9A024P011Q09-02",
+        "JDX9A024P011Q04"
+      ],
+      "question_versions": {
+        "JDX9A024P011Q05-01": "JDX9A024P011Q05-01@snapshot:07c21bb12d34870f9b40",
+        "JDX9A024P011Q09-01": "JDX9A024P011Q09-01@snapshot:4d8896cf56404b78d6fb",
+        "JDX9A024P011Q09-02": "JDX9A024P011Q09-02@snapshot:1ec579d14d017eed09fd",
+        "JDX9A024P011Q04": "JDX9A024P011Q04@snapshot:0bf8f20d98bd69573d0f"
+      },
+      "practice_kind": "专题",
+      "objective_level": "基础达标"
+    },
+    {
+      "id": "EXP-G9-06",
+      "title": "9年级·比例式·条件求值",
+      "grade": 9,
+      "node_ids": [
+        "geometry.similarity"
+      ],
+      "description": "9年级·比例式·条件求值，4题；预计20分钟，编辑建议非实测。 先修：比例设公共参数；线段长度为正；因式分解或二次关系求比并筛负值；由总和条件求参数与代数式值。 层级依据：含变形、去括号或规则连续应用；依题文与既有解法确定；编辑目标层级，不是实测难度。",
+      "estimated_minutes": 20,
+      "ids": [
+        "JDX9A024P011Q08",
+        "JDX9A024P011Q05-02",
+        "JDX9A024P012Q01",
+        "JDX9A024P012Q04"
+      ],
+      "question_versions": {
+        "JDX9A024P011Q08": "JDX9A024P011Q08@snapshot:fea92cf9ce633b8e4b09",
+        "JDX9A024P011Q05-02": "JDX9A024P011Q05-02@snapshot:4dc1bfb82d0a4bcbd35b",
+        "JDX9A024P012Q01": "JDX9A024P012Q01@snapshot:3cbfde86a1904f1b60bc",
+        "JDX9A024P012Q04": "JDX9A024P012Q04@snapshot:079c4e4dffe9c2ab4507"
+      },
+      "practice_kind": "专题",
+      "objective_level": "熟练运用"
+    },
+    {
+      "id": "G6-T1-TEXTBOOK-MONTH1-01",
+      "title": "六年级第一学期第一个月月考·普通常规教材范围版",
+      "grade": 6,
+      "term": "第一学期",
+      "scene": "month1",
+      "description": "25题，100分。覆盖整除、素因数、公因数与公倍数；按所列教材范围编排，建议90分钟。",
+      "estimated_minutes": 90,
+      "ids": [
+        "JDX6U001P010Q05",
+        "JDX6U001P010Q06",
+        "JDX6U001P010Q07",
+        "JDX6U001P011Q01",
+        "JDX6U001P011Q03",
+        "JDX6U001P019Q01",
+        "JDX6U001P019Q03",
+        "JDX6U001P029Q02",
+        "JDX6U001P029Q04",
+        "JDX6U001P014Q01",
+        "JDX6U001P010Q03",
+        "JDX6U001P011Q07",
+        "JDX6U001P019Q04",
+        "JDX6U001P019Q05",
+        "JDX6U001P029Q06",
+        "JDX6U001P029Q07",
+        "JDX6U001P020Q06-03",
+        "JDX6U001P020Q06-04",
+        "JDX6U001P032Q08-01",
+        "JDX6U001P032Q08-02",
+        "JDX6U001P013Q04",
+        "JDX6U001P030Q01",
+        "JDX6U001P031Q01",
+        "JDX6U001P034Q02",
+        "JDX6U001P034Q05"
+      ],
+      "question_versions": {
+        "JDX6U001P010Q05": "JDX6U001P010Q05@snapshot:f57b86f6392007fc9579",
+        "JDX6U001P010Q06": "JDX6U001P010Q06@snapshot:2a2ad93002bd06aeb6e6",
+        "JDX6U001P010Q07": "JDX6U001P010Q07@snapshot:1fe76cde357b45da5678",
+        "JDX6U001P011Q01": "JDX6U001P011Q01@snapshot:2b4ba06686e43e801085",
+        "JDX6U001P011Q03": "JDX6U001P011Q03@snapshot:c0924347b8d196c23ebb",
+        "JDX6U001P019Q01": "JDX6U001P019Q01@snapshot:a56cfcecd9772a8d35ca",
+        "JDX6U001P019Q03": "JDX6U001P019Q03@snapshot:e62650e972f953249719",
+        "JDX6U001P029Q02": "JDX6U001P029Q02@snapshot:4124374e09a0d79f39e6",
+        "JDX6U001P029Q04": "JDX6U001P029Q04@snapshot:46fa3dce9d80a971aba7",
+        "JDX6U001P014Q01": "JDX6U001P014Q01@snapshot:1135687cec8c341b4f26",
+        "JDX6U001P010Q03": "JDX6U001P010Q03@snapshot:475dd94d414b7591b270",
+        "JDX6U001P011Q07": "JDX6U001P011Q07@snapshot:eb25d0518ca23184d190",
+        "JDX6U001P019Q04": "JDX6U001P019Q04@snapshot:42d2f98cea233582d948",
+        "JDX6U001P019Q05": "JDX6U001P019Q05@snapshot:e50474332424168dea07",
+        "JDX6U001P029Q06": "JDX6U001P029Q06@snapshot:6bc1d8da530311236c84",
+        "JDX6U001P029Q07": "JDX6U001P029Q07@snapshot:d63aa9f1a95d675e7d1b",
+        "JDX6U001P020Q06-03": "JDX6U001P020Q06-03@snapshot:48dcb4242bfa656db7b9",
+        "JDX6U001P020Q06-04": "JDX6U001P020Q06-04@snapshot:ed5a5de5e3d80010de09",
+        "JDX6U001P032Q08-01": "JDX6U001P032Q08-01@snapshot:018c3a99208d6dd23d62",
+        "JDX6U001P032Q08-02": "JDX6U001P032Q08-02@snapshot:738bdb2e7bc11420f45a",
+        "JDX6U001P013Q04": "JDX6U001P013Q04@snapshot:f8376bd4e29877de011d",
+        "JDX6U001P030Q01": "JDX6U001P030Q01@snapshot:8fa046f8f117777ad5fe",
+        "JDX6U001P031Q01": "JDX6U001P031Q01@snapshot:fa48704b2bcac9253e13",
+        "JDX6U001P034Q02": "JDX6U001P034Q02@snapshot:01f0d01df2f68ce8eb38",
+        "JDX6U001P034Q05": "JDX6U001P034Q05@snapshot:51b5f22eadb72394334c"
+      },
+      "node_ids": [
+        "number.divisibility",
+        "number.divisors"
+      ],
+      "point_values": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "total_points": 100,
+      "scope_note": "普通常规 · 《交大之星》六上教材范围版：整除、素因数、公因数与公倍数。",
+      "practice_kind": "综合"
+    },
+    {
+      "id": "G6-T1-TEXTBOOK-MONTH3-01",
+      "title": "六年级第一学期第三个月月考·普通常规教材范围版",
+      "grade": 6,
+      "term": "第一学期",
+      "scene": "month3",
+      "description": "24题，100分。覆盖整除、分数、比和比例；按所列教材范围编排，建议90分钟。",
+      "estimated_minutes": 90,
+      "ids": [
+        "JDX6U001P010Q05",
+        "JDX6U001P039Q01",
+        "JDX6U001P084Q01",
+        "JDX6U001P010Q06",
+        "JDX6U001P039Q02",
+        "JDX6U001P084Q02",
+        "JDX6U001P010Q07",
+        "JDX6U001P040Q01",
+        "JDX6U001P010Q01",
+        "JDX6U001P039Q03",
+        "JDX6U001P084Q04",
+        "JDX6U001P010Q02",
+        "JDX6U001P051Q01-01",
+        "JDX6U001P084Q05",
+        "JDX6U001P010Q03",
+        "JDX6U001P051Q02-01",
+        "JDX6U001P085Q03",
+        "JDX6U001P010Q04",
+        "JDX6U001P011Q13",
+        "JDX6U001P033Q07-01",
+        "JDX6U001P054Q02",
+        "JDX6U001P054Q06",
+        "JDX6U001P087Q03",
+        "JDX6U001P091Q03"
+      ],
+      "question_versions": {
+        "JDX6U001P010Q05": "JDX6U001P010Q05@snapshot:f57b86f6392007fc9579",
+        "JDX6U001P039Q01": "JDX6U001P039Q01@snapshot:8d943752880d9c834fb4",
+        "JDX6U001P084Q01": "JDX6U001P084Q01@snapshot:394c219dfe1e0d9ae0e5",
+        "JDX6U001P010Q06": "JDX6U001P010Q06@snapshot:2a2ad93002bd06aeb6e6",
+        "JDX6U001P039Q02": "JDX6U001P039Q02@snapshot:0a45e1e4b422c9256446",
+        "JDX6U001P084Q02": "JDX6U001P084Q02@snapshot:82e1617343e70f9a4dd5",
+        "JDX6U001P010Q07": "JDX6U001P010Q07@snapshot:1fe76cde357b45da5678",
+        "JDX6U001P040Q01": "JDX6U001P040Q01@snapshot:c06d9741a7aa60779358",
+        "JDX6U001P010Q01": "JDX6U001P010Q01@snapshot:4eefe78d553be5c64037",
+        "JDX6U001P039Q03": "JDX6U001P039Q03@snapshot:a783c70ce02a880c2eff",
+        "JDX6U001P084Q04": "JDX6U001P084Q04@snapshot:3b1f7459b5f3d0946c58",
+        "JDX6U001P010Q02": "JDX6U001P010Q02@snapshot:8f059dac053631d6e7f6",
+        "JDX6U001P084Q05": "JDX6U001P084Q05@snapshot:517b133395897f9320a5",
+        "JDX6U001P010Q03": "JDX6U001P010Q03@snapshot:475dd94d414b7591b270",
+        "JDX6U001P085Q03": "JDX6U001P085Q03@snapshot:39c9612fd3246dc8cacc",
+        "JDX6U001P010Q04": "JDX6U001P010Q04@snapshot:1d4b0d90e5e01f9a1a03",
+        "JDX6U001P011Q13": "JDX6U001P011Q13@snapshot:03ee850630c03c57c147",
+        "JDX6U001P033Q07-01": "JDX6U001P033Q07-01@snapshot:7d650133303bce80af55",
+        "JDX6U001P054Q02": "JDX6U001P054Q02@snapshot:aa48edc23767f3d0bad6",
+        "JDX6U001P054Q06": "JDX6U001P054Q06@snapshot:d9936fbea1122a8cf775",
+        "JDX6U001P087Q03": "JDX6U001P087Q03@snapshot:b97b084b26efd355314b",
+        "JDX6U001P091Q03": "JDX6U001P091Q03@snapshot:7acc7feee29c23fb5b5f",
+        "JDX6U001P051Q01-01": "JDX6U001P051Q01-01@snapshot:b8771bbe816a1ec64e81",
+        "JDX6U001P051Q02-01": "JDX6U001P051Q02-01@snapshot:0e7833cadfd93ab00554"
+      },
+      "node_ids": [
+        "number.divisibility",
+        "number.rational",
+        "number.arithmetic",
+        "application.model",
+        "number.divisors"
+      ],
+      "point_values": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "total_points": 100,
+      "scope_note": "普通常规 · 《交大之星》六上教材范围版：整除、分数、比和比例。",
+      "practice_kind": "综合"
+    },
+    {
+      "id": "G6-T1-TEXTBOOK-FINAL-01",
+      "title": "六年级第一学期期末·普通常规教材范围版",
+      "grade": 6,
+      "term": "第一学期",
+      "scene": "final",
+      "description": "24题，100分。覆盖整除、分数、比和比例、圆与扇形；按所列教材范围编排，建议90分钟。",
+      "estimated_minutes": 90,
+      "ids": [
+        "JDX6U001P010Q08",
+        "JDX6U001P042Q01",
+        "JDX6U001P084Q03",
+        "JDX6U001P106Q01",
+        "JDX6U001P014Q01",
+        "JDX6U001P042Q02",
+        "JDX6U001P085Q01",
+        "JDX6U001P106Q02",
+        "JDX6U001P011Q08",
+        "JDX6U001P039Q04-03",
+        "JDX6U001P085Q04",
+        "JDX6U001P106Q03",
+        "JDX6U001P011Q09",
+        "JDX6U001P051Q01-02",
+        "JDX6U001P086Q01",
+        "JDX6U001P106Q04",
+        "JDX6U001P011Q10",
+        "JDX6U001P052Q01-02",
+        "JDX6U001P054Q04",
+        "JDX6U001P087Q04",
+        "JDX6U001P106Q06",
+        "JDX6U001P110Q06",
+        "JDX6U001P113Q07",
+        "JDX6U001P115Q07"
+      ],
+      "question_versions": {
+        "JDX6U001P010Q08": "JDX6U001P010Q08@snapshot:705f18ec581cb5abbd68",
+        "JDX6U001P042Q01": "JDX6U001P042Q01@snapshot:808a8ce190a45819bd0d",
+        "JDX6U001P084Q03": "JDX6U001P084Q03@snapshot:dcf929285b2c7637cc1a",
+        "JDX6U001P106Q01": "JDX6U001P106Q01@snapshot:d670d443c5f55c55380b",
+        "JDX6U001P014Q01": "JDX6U001P014Q01@snapshot:1135687cec8c341b4f26",
+        "JDX6U001P042Q02": "JDX6U001P042Q02@snapshot:954b2c67b8811e170e50",
+        "JDX6U001P085Q01": "JDX6U001P085Q01@snapshot:b3b440311e4309c90ecb",
+        "JDX6U001P106Q02": "JDX6U001P106Q02@snapshot:0f0de325ebda16aefb63",
+        "JDX6U001P011Q08": "JDX6U001P011Q08@snapshot:6520ffd49f155c19699e",
+        "JDX6U001P039Q04-03": "JDX6U001P039Q04-03@snapshot:ff38f52b7b050d3c7110",
+        "JDX6U001P085Q04": "JDX6U001P085Q04@snapshot:63cace8989f9037712ff",
+        "JDX6U001P106Q03": "JDX6U001P106Q03@snapshot:ab8b41a1fd2270a6628f",
+        "JDX6U001P011Q09": "JDX6U001P011Q09@snapshot:ad992b442fd083b8366a",
+        "JDX6U001P086Q01": "JDX6U001P086Q01@snapshot:66e3325c3ff54a2187a7",
+        "JDX6U001P106Q04": "JDX6U001P106Q04@snapshot:fbe3c6faa1d836ddb841",
+        "JDX6U001P011Q10": "JDX6U001P011Q10@snapshot:3153c5fa7e58278acbcc",
+        "JDX6U001P054Q04": "JDX6U001P054Q04@snapshot:fefab2f0ffa16e3bbb01",
+        "JDX6U001P087Q04": "JDX6U001P087Q04@snapshot:ccce850fdca4ac8080a7",
+        "JDX6U001P106Q06": "JDX6U001P106Q06@snapshot:fb2b3aaf8a047ddc1674",
+        "JDX6U001P110Q06": "JDX6U001P110Q06@snapshot:be74a7f1770edcea5837",
+        "JDX6U001P113Q07": "JDX6U001P113Q07@snapshot:dea78f99bc67467fb47e",
+        "JDX6U001P115Q07": "JDX6U001P115Q07@snapshot:c516dfbb955713736e4d",
+        "JDX6U001P051Q01-02": "JDX6U001P051Q01-02@snapshot:b04da613ce470c6b6444",
+        "JDX6U001P052Q01-02": "JDX6U001P052Q01-02@snapshot:de56c2fa7a24689c27ac"
+      },
+      "node_ids": [
+        "number.divisibility",
+        "number.rational",
+        "geometry.circle",
+        "application.model",
+        "number.divisors",
+        "number.arithmetic"
+      ],
+      "point_values": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "total_points": 100,
+      "scope_note": "普通常规 · 《交大之星》六上教材范围版：整除、分数、比和比例、圆与扇形。",
+      "practice_kind": "综合"
+    }
+  ]
+}

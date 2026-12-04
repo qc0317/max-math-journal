@@ -107,6 +107,17 @@ def operator_mail(command,state_root,message_id=None,output=None):
     import contextlib, os, sqlite3
     from pathlib import Path
     root=operator_root(state_root)
+    if command=='mail-export':
+        if os.environ.get('SHIJI_HTTP_MODE')=='https-proxy':
+            raise ValueError('Email link export is disabled in HTTPS administrator recovery mode')
+        marker=root/'process.json'
+        if marker.is_file():
+            try:
+                mode=json.loads(marker.read_text(encoding='utf-8-sig')).get('http_mode')
+            except (ValueError,OSError,TypeError,AttributeError):
+                raise ValueError('Unable to verify local mailbox runtime mode') from None
+            if mode=='https-proxy':
+                raise ValueError('Email link export is disabled in HTTPS administrator recovery mode')
     with contextlib.closing(sqlite3.connect((root/'state.sqlite3').as_uri()+'?mode=ro',uri=True)) as db:
         db.execute('PRAGMA query_only=ON')
         if command=='mail-list':
