@@ -1,0 +1,21 @@
+{
+  "format": "shiji-aes256-gcm-parts-v1",
+  "manifest_sha256": "cdd41fe2e918fa7dd8d2d7cb42bff0103b70fb84c45dc0db0e0516619ee0564a",
+  "parts": [
+    {
+      "file": "public.tar.gz.part01.bin",
+      "bytes": 67108892,
+      "sha256": "8f829f3a72c5e16c68218d60c87d37ca7d1fb3e1139910e9607442b874cb75c8"
+    },
+    {
+      "file": "public.tar.gz.part02.bin",
+      "bytes": 67108892,
+      "sha256": "c8f54c2d93a00d6f10eb485835ec06be913a3953efc072f30e9e932c4a0b99a0"
+    },
+    {
+      "file": "public.tar.gz.part03.bin",
+      "bytes": 51813190,
+      "sha256": "ea27d17c451d65e4e0e838793122e84a9747cbc7d7b497c104bb3ac12e9f0a9f"
+    }
+  ]
+}
