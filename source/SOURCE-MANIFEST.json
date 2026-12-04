@@ -118,8 +118,8 @@
     },
     {
       "path": "source/v3/candidate/web/preset-papers.json",
-      "sha256": "2a8a434d5eb635f4be64128eb209d03fa69dc38f5d13b91ea862499307ecdfea",
-      "bytes": 100209
+      "sha256": "1c5ba07783c1fd355d9c847abdca31fa52a9d8e13a24104ebd5f6812a40155dd",
+      "bytes": 77377
     },
     {
       "path": "source/v3/candidate/web/style.css",
