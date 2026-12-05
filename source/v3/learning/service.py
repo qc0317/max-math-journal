@@ -146,6 +146,33 @@ CREATE TABLE IF NOT EXISTS learning_audit(id INTEGER PRIMARY KEY AUTOINCREMENT,l
   require(len(set(w['favorites']))==len(w['favorites']) and all((q,1) in self.versions for q in w['favorites']))
   return w
 
+def workspace_transport(workspace):
+ # Identify equal snapshots by all fields, never by question ID or version labels alone.
+ pool, seen = [], {}
+ original_bytes = 0
+ unique_bytes = 0
+ def ref(snapshot):
+  nonlocal original_bytes, unique_bytes
+  if not isinstance(snapshot,dict):return snapshot
+  key=canon(snapshot)
+  original_bytes+=len(key)
+  index=seen.get(key)
+  if index is None:
+   index=len(pool);seen[key]=index;pool.append(snapshot);unique_bytes+=len(key)
+  return {'snapshot_ref':index}
+ def attempt(row):
+  snapshot=row.get('question_snapshot')
+  return {**row,'question_snapshot':ref(snapshot)} if isinstance(snapshot,dict) else row
+ def paper(row):
+  snapshots=row.get('snapshots')
+  return {**row,'snapshots':{key:ref(value) for key,value in snapshots.items()}} if isinstance(snapshots,dict) else row
+ packed={**workspace,'attempts':[attempt(row) for row in workspace['attempts']],
+  'papers':[paper(row) for row in workspace['papers']],
+  'sessions':[paper(row) for row in workspace['sessions']]}
+ # Small or mostly unique workspaces retain the original response.
+ if original_bytes-unique_bytes<max(16384,original_bytes//5):return {'workspace':workspace}
+ return {'workspace_encoding':'snapshot-pool-v1','packed_workspace':packed,'snapshot_pool':pool}
+
 class Handler(base.Handler):
  def common_headers(self):
   self.send_header('Cache-Control','no-store, private')
@@ -182,7 +209,8 @@ class Handler(base.Handler):
      self.db.execute('INSERT INTO learning_workspaces VALUES(?,?,?,?,?) ON CONFLICT(learner_id) DO UPDATE SET revision=excluded.revision,payload=excluded.payload,updated=excluded.updated,actor=excluded.actor',(learner,revision,canon(w),int(time.time()),user['id']))
      self.db.execute('INSERT INTO learning_audit(learner_id,actor,revision,payload_sha256,at) VALUES(?,?,?,?,?)',(learner,user['id'],revision,base.digest(canon(w)),int(time.time())))
      old=w
-   return self.reply({'workspace':old,'revision':revision,'learner_id':learner,'synthetic_only':True},headers={'ETag':'"'+str(revision)+'"'})
+   encoding=workspace_transport(old) if read and self.query.get('format')==['snapshot-pool-v1'] else {'workspace':old}
+   return self.reply({**encoding,'revision':revision,'learner_id':learner,'synthetic_only':True},headers={'ETag':'"'+str(revision)+'"'})
   return super().route(path)
 
 def main():
