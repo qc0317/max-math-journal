@@ -572,6 +572,22 @@ class Handler(learning.Handler):
    except OSError:raise base.APIError(503,'paper_catalog_unavailable')
   if read and path=='/api/v1/learning/presets':
    u=self.authenticate();return self.reply(self.app.preset_bundle(self.app.unavailable_questions(self.db,u)))
+  if read and path=='/api/v1/public/knowledge-nodes':return self.reply({'nodes':self.app.catalog['nodes']})
+  if read and path in ('/api/v1/public/catalog-page','/api/v1/learning/catalog-page'):
+   raw=self.query.get('page',['1'])
+   require(len(raw)==1 and re.fullmatch('[1-9][0-9]{0,5}',raw[0]) is not None,422,'invalid_page')
+   signed=path.startswith('/api/v1/learning/')
+   u=self.authenticate() if signed else None
+   overview=self.app.catalog_view(self.db,u) if signed else self.app.public_catalog()
+   rows=overview['questions']
+   count=len(rows);page=min(int(raw[0]),max(1,(count+49)//50))
+   items=rows[(page-1)*50:page*50]
+   blocked=self.app.unavailable_questions(self.db,u) if signed else set()
+   return self.reply({'items':items,'count':count,'page':page,'nodes':overview['nodes'],
+    'grades':list(dict.fromkeys(q['grade'] for q in rows if q.get('grade'))),
+    'sources':sorted({q['source_label'] for q in rows if q.get('source_label') and not q.get('source_paper_id')}),
+    'exam_sources':list({q['source_paper_id']:q.get('source_label') for q in rows if q.get('source_paper_id')}.items()),
+    'unavailable_ids':[q['id'] for q in items if q['id'] in blocked]})
   if read and path=='/api/v1/public/catalog':return self.reply(self.app.public_catalog())
   if read and path=='/api/v1/public/presets':return self.reply(self.app.preset_bundle(public=True))
   if read and path=='/api/v1/public/search':
@@ -616,7 +632,7 @@ class Handler(learning.Handler):
    return self.reply({'assets':[self.app.asset_info(self.db,u,x) for x in dict.fromkeys(ids)]})
   match=re.fullmatch(r'/api/v1/library/questions/([A-Za-z0-9_.:()-]+)',path)
   if read and match:
-   u=self.authenticate();qid=match.group(1);q=self.app.question_by_id.get(qid);require(q is not None and self.app.question_visible(self.db,u,q),404,'not_found');prompt=self.query.get('view')==['prompt'];value=self.app.question_prompt(q) if prompt else q;return self.reply({'question':value,'question_view':'prompt' if prompt else 'complete',**self.app.option_projection.response(q),'asset_links':[self.app.asset_info(self.db,u,x['asset_id']) for x in value.get('figure_refs',[]) if x.get('asset_id')]})
+   u=self.authenticate();qid=match.group(1);q=self.app.question_by_id.get(qid);require(q is not None and self.app.question_visible(self.db,u,q),404,'not_found');prompt=self.query.get('view')==['prompt'];value=self.app.question_prompt(q) if prompt else q;return self.reply({'question':value,'question_view':'prompt' if prompt else 'complete',**self.app.option_projection.response(q),'practice_unavailable':qid in self.app.unavailable_questions(self.db,u),'asset_links':[self.app.asset_info(self.db,u,x['asset_id']) for x in value.get('figure_refs',[]) if x.get('asset_id')]})
   match=re.fullmatch(r'/api/v1/learners/([A-Za-z0-9_-]+)/legacy-drafts(?:/(restore))?',path)
   if match and (read or method=='POST'):
    learner,action=match.groups();require((read and action is None) or (method=='POST' and action=='restore'),405,'method_not_allowed')

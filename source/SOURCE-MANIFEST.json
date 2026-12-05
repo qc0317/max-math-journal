@@ -1,5 +1,5 @@
 {
-  "scope": "Public portable source. Updated app.js and learning-ux.js match the deployed HTTPS assets. Data version is recorded separately.",
+  "scope": "Portable production source for HK, with first-navigation performance update; public content version is recorded separately.",
   "files": [
     {
       "path": "source/v3/candidate/account_lifecycle.py",
@@ -58,8 +58,8 @@
     },
     {
       "path": "source/v3/candidate/service.py",
-      "sha256": "f0950c8bf33684415b1bf52ceffcf2a8d8cbdce143abe9c1b05f4e8d42f29af3",
-      "bytes": 65665
+      "sha256": "99e7151c898eddd4582d09fe64e05b82c47a12a44f6cb5b7961640e776b7c48a",
+      "bytes": 66920
     },
     {
       "path": "source/v3/candidate/social_projection.py",
@@ -73,8 +73,8 @@
     },
     {
       "path": "source/v3/candidate/web/app.js",
-      "sha256": "dba93724bf465c988bf54242a78d910316837943524b2f23446220986e230fc3",
-      "bytes": 107433
+      "sha256": "4ac44a5878e7b1df70da206d6fdba4076605b648ecebcab76e93b4d177de44b0",
+      "bytes": 109904
     },
     {
       "path": "source/v3/candidate/web/D3-LICENSE.txt",
@@ -88,8 +88,8 @@
     },
     {
       "path": "source/v3/candidate/web/index.html",
-      "sha256": "10c58ef90f4a6df4477cbad51813e4844c25f95ac379a21e82696dd1e6f59ffc",
-      "bytes": 1270
+      "sha256": "2dfb9db34444755a07a27482c4a1874144bf8e70ae46af86bd95f3866f402ff2",
+      "bytes": 1226
     },
     {
       "path": "source/v3/candidate/web/knowledge-graph.js",
@@ -103,8 +103,8 @@
     },
     {
       "path": "source/v3/candidate/web/learning-ux.js",
-      "sha256": "2cb37a483625394472c1a4d6ea96c405d118f5826f3fac63f5da025593333f01",
-      "bytes": 318198
+      "sha256": "7594fbd7026564c625580a9e364b9d557f9c3f31388916ab9f44559a8fcb227c",
+      "bytes": 320852
     },
     {
       "path": "source/v3/candidate/web/logo.png",
