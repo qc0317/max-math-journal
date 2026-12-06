@@ -103,8 +103,8 @@
     },
     {
       "path": "source/v3/candidate/web/learning-ux.js",
-      "sha256": "7594fbd7026564c625580a9e364b9d557f9c3f31388916ab9f44559a8fcb227c",
-      "bytes": 320852
+      "sha256": "53d8841358488f0bafe9708e5a78ecfb90e41100420ec11e20085953ecd040c0",
+      "bytes": 321953
     },
     {
       "path": "source/v3/candidate/web/logo.png",
@@ -128,8 +128,8 @@
     },
     {
       "path": "source/v3/candidate/web/visual-theme.css",
-      "sha256": "23a72f91ae0c9a0b4800e0c6c9bdd2ac46d8c77097796b51694a3600a2b0d5e5",
-      "bytes": 43460
+      "sha256": "ed044468a82921b8253593676f9e1ca6c9da47e7ed2dc5bc83d17ffc109ecc97",
+      "bytes": 49336
     },
     {
       "path": "source/v3/learning/service.py",
