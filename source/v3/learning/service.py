@@ -146,6 +146,37 @@ CREATE TABLE IF NOT EXISTS learning_audit(id INTEGER PRIMARY KEY AUTOINCREMENT,l
   require(len(set(w['favorites']))==len(w['favorites']) and all((q,1) in self.versions for q in w['favorites']))
   return w
 
+
+# Keep the first view free of original answers, worked solutions, attachments and write state.
+FIRST_ATTEMPT_FIELDS = ('id','qid','version','type','kind','paper','session','at','result',
+                        'independent','hint','max','earned','points_lost','method','legacy_entity_id')
+FIRST_PAPER_FIELDS = ('id','title','name','ids','date','session_id','earned','max','total_score','legacy_entity_id')
+FIRST_SESSION_FIELDS = ('id','title','ids','status','created','started','completed','retest','source_type')
+FIRST_PROMPT_FIELDS = ('id','title','statement','node','primary_node','grade','version','version_id')
+
+def first_fields(row, fields):
+ return {key:row[key] for key in fields if key in row}
+
+def workspace_first_view(workspace):
+ attempts=[]
+ for row in workspace['attempts']:
+  item=first_fields(row,FIRST_ATTEMPT_FIELDS)
+  snapshot=row.get('question_snapshot')
+  if isinstance(snapshot,dict):
+   item['question_preview']=first_fields(snapshot,FIRST_PROMPT_FIELDS)
+   node=(snapshot.get('knowledge') or {}).get('primary') if isinstance(snapshot.get('knowledge'),dict) else None
+   if node and not item['question_preview'].get('node'):
+    item['question_preview']['knowledge']={'primary':node}
+  attempts.append(item)
+ sessions=[]
+ for row in workspace['sessions']:
+  item=first_fields(row,FIRST_SESSION_FIELDS)
+  item['answered_count']=sum(bool(str(r.get('answer') or '').strip()) for r in (row.get('responses') or {}).values())
+  sessions.append(item)
+ return {'name':workspace.get('name'), 'attempts':attempts,
+         'papers':[first_fields(row,FIRST_PAPER_FIELDS) for row in workspace['papers']],
+         'sessions':sessions}
+
 def workspace_transport(workspace):
  # Identify equal snapshots by all fields, never by question ID or version labels alone.
  pool, seen = [], {}
@@ -202,14 +233,19 @@ class Handler(base.Handler):
    name=self.db.execute('SELECT display_name FROM learners WHERE id=?',(learner,)).fetchone()['display_name']
    old=json.loads(row['payload']) if row else {'name':name,'attempts':[],'sessions':[],'papers':[],'favorites':[]};revision=row['revision'] if row else 0
    if not read:
-    body=self.input();require(set(body)=={'workspace','expected_revision'},422,'invalid_write_fields');expected=body['expected_revision'];require(type(expected) is int and expected>=0)
+    body=self.input();require(set(body)=={'workspace','expected_revision'},422,'invalid_write_fields')
+    require(self.query.get('format')!=['first-view-v1'],422,'read_only_workspace_view')
+    expected=body['expected_revision'];require(type(expected) is int and expected>=0)
     w=self.app.normalize(body['workspace'],old,user['id'])
     if canon(w)!=canon(old):
      require(expected==revision,409,'stale_revision');revision+=1
      self.db.execute('INSERT INTO learning_workspaces VALUES(?,?,?,?,?) ON CONFLICT(learner_id) DO UPDATE SET revision=excluded.revision,payload=excluded.payload,updated=excluded.updated,actor=excluded.actor',(learner,revision,canon(w),int(time.time()),user['id']))
      self.db.execute('INSERT INTO learning_audit(learner_id,actor,revision,payload_sha256,at) VALUES(?,?,?,?,?)',(learner,user['id'],revision,base.digest(canon(w)),int(time.time())))
      old=w
-   encoding=workspace_transport(old) if read and self.query.get('format')==['snapshot-pool-v1'] else {'workspace':old}
+   if read and self.query.get('format')==['first-view-v1']:
+    encoding={'workspace_encoding':'first-view-v1','first_view':workspace_first_view(old)}
+   else:
+    encoding=workspace_transport(old) if read and self.query.get('format')==['snapshot-pool-v1'] else {'workspace':old}
    return self.reply({**encoding,'revision':revision,'learner_id':learner,'synthetic_only':True},headers={'ETag':'"'+str(revision)+'"'})
   return super().route(path)
 

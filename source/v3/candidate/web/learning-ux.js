@@ -64,7 +64,7 @@ function uxRecommendations(){
 function home(){
  if(!user())return landing();const r=uxRecommendations(),active=user().sessions.filter(s=>s.status!=='completed'&&composerInListing(s.id)).slice(-1)[0],completedToday=attempts().filter(a=>uxDay(a.at)===uxDay(new Date())).length;
  return `<div class="ux-personal-heading"><div><p class="eyebrow">YOUR LEARNING</p><h2>我的下一步</h2><p class="subtitle">${esc(user().name)}，${completedToday?'今天已留下 '+completedToday+' 次作答。':'从继续练习、错题或新卷中选择一步。'}</p></div>${uxPreferences()}</div>`+
- (active?`<section class="ux-resume"><div><span class="eyebrow">继续上次</span><h2>${esc(active.title)}</h2><p>${Object.values(active.responses).filter(r=>String(r.answer||'').trim()).length} / ${active.ids.length} 道已留下答案 · ${active.status==='draft'?'尚未开始':'进行中'}</p></div>${uxButton('继续这份练习','resume',active.id,'primary')}</section>`:'')+
+ (active?`<section class="ux-resume"><div><span class="eyebrow">继续上次</span><h2>${esc(active.title)}</h2><p>${(active.answered_count??Object.values(active.responses||{}).filter(r=>String(r.answer||'').trim()).length)} / ${active.ids.length} 道已留下答案 · ${active.status==='draft'?'尚未开始':'进行中'}</p></div>${uxButton('继续这份练习','resume',active.id,'primary')}</section>`:'')+
  `<div class="ux-recommendations"><article class="panel ux-recommendation"><span class="ux-card-icon">${icon('wrong')}</span><p class="eyebrow">回看与再试</p><h2>今日错题复测</h2><p class="ux-card-lead">${r.wrongIds.length?r.wrongIds.length+' 道原错题':'从第一次练习开始'}</p><p class="subtitle">${r.wrongIds.length?'这些题曾有失分记录，尚无后续自报独立、未用提示的正确作答。':'当前没有待复测错题。完成练习后，这里会根据你的记录安排复测。'}</p><div class="ux-card-bottom"><small>${r.wrongIds.length?'预计 '+r.wrongIds.length*3+' 分钟 · 原题快照保留':'无需上传解题过程即可开始'}</small>${r.wrongIds.length?uxButton('开始原题复测','retest-batch',r.wrongIds.join(','),'primary'):uxButton('去练习中心','center','','primary')}</div></article>
  <article class="panel ux-recommendation ux-recommendation-featured"><span class="ux-card-icon">${icon('paper')}</span><p class="eyebrow">一份准备好的练习</p><h2>今日推荐试卷</h2><p class="ux-card-lead">${esc(r.paper?.title||'先选择年级，找到适合的卷子')}</p><p class="subtitle">${r.paper?`${r.paper.grade}年级 · ${r.paper.ids.length} 道 · 预计${r.paper.estimated_minutes}分钟。${!UX.grade?'可先选择年级，再安排适合的练习。':r.focus&&r.paper.node_ids.includes(r.focus[0])?'包含你曾失分的知识点。':(r.paper.estimated_minutes>UX.minutes?'本卷可分次完成，可先练'+UX.minutes+'分钟，进度会保存。':'按所选年级和可用时间安排。')}`:'公共卷子可以直接领取，每次作答单独保存。'}</p><div class="ux-card-bottom"><small>${r.paper?'共享空白卷 · 个人作答':'基础与专题卷，随时可选'}</small>${r.paper?uxButton('查看并开始','preset',r.paper.id,'primary'):uxButton('浏览准备好的卷子','center','','primary')}</div></article>
  <article class="panel ux-recommendation"><span class="ux-card-icon">${icon('map')}</span><p class="eyebrow">围绕一个知识点练习</p><h2>常错专项训练</h2><p class="ux-card-lead">${r.focus?esc(N[r.focus[0]].name):'积累记录，找到练习方向'}</p><p class="subtitle">${r.focus?`这个知识点有 ${r.focus[1]} 条失分记录。${r.focus[1]>=2?'安排几道同类题巩固。':'目前只有一次失分，先作为曾错知识点练习。'}`:'暂无足够的错误证据，不推断你哪里薄弱。可以先做一份基础卷。'}</p><div class="ux-card-bottom"><small>${r.focus&&r.drillIds.length?r.drillIds.length+' 道同类题 · 与今日原题复测去重':'完成练习后逐步形成自己的专项'}</small>${r.focus&&(r.drillIds.length||r.focus)?uxButton('开始专项练习','drill',r.drillIds.join(','),'primary'):uxButton('选择基础练习','center','','primary')}</div></article></div>
@@ -735,7 +735,7 @@ document.addEventListener('click',async e=>{
 let IA={kind:'all'};
 const iaClear=clearPrivate;
 clearPrivate=function(){IA={kind:'all'};iaClear()};
-function iaPracticeRows(s){return user().attempts.filter(a=>a.session===s.id&&a.type!=='correction').map(a=>({a,result:viewResult(a.result),node:s.snapshots[a.qid]?.node||s.snapshots[a.qid]?.primary_node||s.snapshots[a.qid]?.knowledge?.primary||'unknown'}))}
+function iaPracticeRows(s){return user().attempts.filter(a=>a.session===s.id&&a.type!=='correction').map(a=>({a,result:viewResult(a.result),node:s.snapshots?.[a.qid]?.node||s.snapshots?.[a.qid]?.primary_node||s.snapshots?.[a.qid]?.knowledge?.primary||'unknown'}))}
 function iaStats(rows){const correct=rows.filter(r=>r.result==='correct').length,wrong=rows.filter(r=>['wrong','partial','blank'].includes(r.result)).length;return {total:rows.length,correct,wrong,unknown:rows.length-correct-wrong}}
 function iaRecords(){
  if(!user())return [];
@@ -1602,9 +1602,11 @@ window.ShijiUX.prepare=async function(page,id,qid){
   const data=await privateRequest(composerLibraryPath());
   const localRevision=revision;
   if(current===renderSerial&&isCurrent(g)&&saveState==='idle'&&data.workspace_revision!==revision){
-   const fresh=await privateRequest('/api/v1/learners/'+encodeURIComponent(learner)+'/workspace');
-   if(current===renderSerial&&isCurrent(g)&&saveState==='idle'&&revision===localRevision){
-    db.users[db.current]=fresh.workspace;revision=fresh.revision;mergeHistoricalQuestions();
+   const readOnly=!!workspaceFirstView;
+   const fresh=await privateRequest(workspacePath(learner,readOnly?'first-view-v1':'snapshot-pool-v1'));
+   if(current===renderSerial&&isCurrent(g)&&saveState==='idle'&&revision===localRevision&&readOnly===!!workspaceFirstView){
+    installReadWorkspace(fresh,ctx.account.id);
+    if(!workspaceFirstView)mergeHistoricalQuestions();
    }
   }
   if(current===renderSerial&&isCurrent(g)){composerLibrary.rows=data.items;composerLibrary.visibilityLoaded=true;composerLibrary.error='';composerLibrary.revision=data.workspace_revision}

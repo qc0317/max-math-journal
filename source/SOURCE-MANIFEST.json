@@ -73,8 +73,8 @@
     },
     {
       "path": "source/v3/candidate/web/app.js",
-      "sha256": "6d5666e708fd09311a5452adb566368cbdaed71e1772f3aaf567da94e024ad3a",
-      "bytes": 111307
+      "sha256": "1ab688a8bb846987893c1ce5b2bfe8179793dc5f6b78daf1ea71e8aa0ff4f936",
+      "bytes": 114283
     },
     {
       "path": "source/v3/candidate/web/D3-LICENSE.txt",
@@ -103,8 +103,8 @@
     },
     {
       "path": "source/v3/candidate/web/learning-ux.js",
-      "sha256": "53d8841358488f0bafe9708e5a78ecfb90e41100420ec11e20085953ecd040c0",
-      "bytes": 321953
+      "sha256": "8d114c626996d36944b13f927a6b99bebe26296772251e6a61b7a726592867b7",
+      "bytes": 322077
     },
     {
       "path": "source/v3/candidate/web/logo.png",
@@ -133,8 +133,8 @@
     },
     {
       "path": "source/v3/learning/service.py",
-      "sha256": "edeaffe205664d37b55d72dc5b77675bf36b5282ef7e2fe2fa447a7610089d1e",
-      "bytes": 18027
+      "sha256": "d8d8f35ca43291b5cc6c7e733ce47ac11b37dc11c50d479e10abb3a3127bfcf5",
+      "bytes": 19929
     },
     {
       "path": "source/v3/runtime/http_boundary.py",

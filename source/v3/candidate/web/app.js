@@ -7,7 +7,8 @@ let nodes=[],questions=[],Q={},N={},topics=[],questionPrompts={},bankSearchTimer
 const makeAttempt=(id,qid,result,answer,date,extra={})=>({id,qid,version:Q[qid].version,result,answer,at:date,independent:true,hint:false,kind:'练习',...extra});
 let db={current:null,users:{}},ctx=null,learner=null,revision=0,generation=0,writeSerial=Promise.resolve(),editSeq=0,saveState='idle',saveFailure='',catalogReady=false,authBusy=false;
 let selected=new Set(),filters={search:'',grade:'',node:'',state:''},wrongTab='open',knowledgeMode='public',pendingAction=null,questionHint=false,composeIds=[];
-const user=()=>db.current?db.users[db.current]:null;
+let workspaceFirstView=null,workspaceFullRequest=null;
+const user=()=>db.current?db.users[db.current]:workspaceFirstView;
 const attempts=(u=user())=>(u?.attempts||[]).filter(a=>a.type!=='correction');
 const recordsFor=(qid,u=user())=>(u?.attempts||[]).filter(a=>a.qid===qid).sort((a,b)=>String(b.at||'').localeCompare(String(a.at||'')));
 const mistakes=(u=user())=>[...new Set(attempts(u).filter(a=>['wrong','partial','blank'].includes(viewResult(a.result))).map(a=>a.qid))].map(qid=>{
@@ -62,7 +63,7 @@ document.addEventListener('click',event=>{
 });
 function noticeError(e){if(e?.name==='AbortError')return;toast(e?.message||'操作未完成，请重试。');paintSaveState()}
 const isCurrent=g=>g===generation;
-function clearPrivate(){clearTimeout(bankSearchTimer);bankSearchTimer=null;questionPrompts={};historyPage=1;generation++;ctx=null;learner=null;revision=0;db={current:null,users:{}};selected.clear();filters.state='';filters.source='';filters.search='';questionHint=false;composeIds=[];knowledgeMode='public';pendingAction=null;saveState='idle';saveFailure='';editSeq++;document.querySelectorAll('textarea,input,select').forEach(el=>{el.value='';if('checked' in el)el.checked=false});$('#modal').close();$('#modalBody').replaceChildren();$('#main').replaceChildren();$('#topbar').replaceChildren();$('#sidebar').replaceChildren();questions=[];Q={};nodes=[];N={};topics=[];assetInfo={};privatePathMap={};archiveData=null;bankWindow=null;accountRows=[];unavailableQuestionIDs.clear();catalogReady=false;searchIDs=null;renderSerial++;}
+function clearPrivate(){workspaceFirstView=null;workspaceFullRequest=null;clearTimeout(bankSearchTimer);bankSearchTimer=null;questionPrompts={};historyPage=1;generation++;ctx=null;learner=null;revision=0;db={current:null,users:{}};selected.clear();filters.state='';filters.source='';filters.search='';questionHint=false;composeIds=[];knowledgeMode='public';pendingAction=null;saveState='idle';saveFailure='';editSeq++;document.querySelectorAll('textarea,input,select').forEach(el=>{el.value='';if('checked' in el)el.checked=false});$('#modal').close();$('#modalBody').replaceChildren();$('#main').replaceChildren();$('#topbar').replaceChildren();$('#sidebar').replaceChildren();questions=[];Q={};nodes=[];N={};topics=[];assetInfo={};privatePathMap={};archiveData=null;bankWindow=null;accountRows=[];unavailableQuestionIDs.clear();catalogReady=false;searchIDs=null;renderSerial++;}
 function sameContext(fresh,capture,target,scope){return fresh.account.id===capture.account.id&&fresh.auth_epoch===capture.auth_epoch&&fresh.learners.some(x=>x.id===target&&x.scopes.includes(scope))}
 async function freshCheck(g=generation,capture=ctx,target=learner,scope='records:read'){
  if(!capture)throw new Error('请先登录。');
@@ -83,6 +84,7 @@ function paintSaveState(){const t=$('#saveState');if(!t)return;const label={idle
 function mergeMetadata(current,committed){for(const a of current.attempts){const found=committed.attempts.find(x=>x.id===a.id);if(found)for(const [k,v] of Object.entries(found))if(!(k in a))a[k]=v;}}
 function save(){
  if(!ctx||!user())return Promise.reject(new Error('请先登录。'));
+ if(!db.current)return Promise.reject(new Error('个人记录尚未完整加载，请重试。'));
  const g=generation,capture=ctx,target=learner,name=db.current,seq=++editSeq;
  const snapshot=structuredClone(user());saveState='saving';paintSaveState();
  const operation=writeSerial.catch(()=>{}).then(async()=>{
@@ -238,7 +240,8 @@ function wire(){
   $('#bankFilterFields').toggleAttribute('data-expanded',bankFiltersExpanded);
  };
 }
-async function render(){const ticket=++renderSerial,g=generation;try{const [page,id,qid]=route().split('/');if(ctx)await freshCheck();const windowedBank=page==='bank'&&!catalogReady&&!Object.values(filters).some(Boolean);
+async function render(){const ticket=++renderSerial,g=generation;try{const [page,id,qid]=route().split('/');if(ctx){if(summaryPage(page))await freshCheck();else if(workspaceFirstView)await ensureFullWorkspace();else await freshCheck()}
+ if(ticket!==renderSerial||!isCurrent(g))return;const windowedBank=page==='bank'&&!catalogReady&&!Object.values(filters).some(Boolean);
  const needsCatalog=page==='bank'&&!windowedBank||['run','topics','practice'].includes(page)||page==='compose'&&id==='new';
  const needsNodes=['knowledge','wrong','insights','home','study','paper-question','attempt-question'].includes(page);
  const needsAssets=ctx&&(['run','paper','paper-question','attempt-question'].includes(page)||page==='study'&&(id==='practice'||UX.tab==='original'));
@@ -260,9 +263,71 @@ function decodeWorkspaceResponse(value){
  }
  return workspace;
 }
-async function hydrate(data,g){ctx=data;learner=data.learners.find(x=>x.scopes.includes('records:read'))?.id;if(!learner)throw Error('此账号没有可访问的学习者。');const v=await privateRequest('/api/v1/learners/'+encodeURIComponent(learner)+'/workspace?format=snapshot-pool-v1',{},'records:read',g,ctx,learner);if(!isCurrent(g))return;db={current:data.account.id,users:{[data.account.id]:decodeWorkspaceResponse(v)}};revision=v.revision;}
+function installFullWorkspace(value, accountID){
+ const full=decodeWorkspaceResponse(value);
+ db={current:accountID,users:{[accountID]:full}};
+ revision=value.revision;
+ workspaceFirstView=null;
+}
+function workspacePath(target,format){
+ return '/api/v1/learners/'+encodeURIComponent(target)+'/workspace?format='+format;
+}
+function summaryPage(page){return ['home','wrong','learning'].includes(page)}
+function ensureFullWorkspace(){
+ if(!workspaceFirstView)return Promise.resolve();
+ if(workspaceFullRequest)return workspaceFullRequest;
+ const g=generation,capture=ctx,target=learner;
+ const request=privateRequest(workspacePath(target,'snapshot-pool-v1'),{},'records:read',g,capture,target)
+  .then(value=>{
+   if(!isCurrent(g)||learner!==target)throw new DOMException('旧操作已取消','AbortError');
+   installFullWorkspace(value,capture.account.id);
+  }).finally(()=>{if(workspaceFullRequest===request)workspaceFullRequest=null});
+ workspaceFullRequest=request;
+ return request;
+}
+async function hydrate(data,g,initialPage=route().split('/' )[0]){
+ ctx=data;
+ learner=data.learners.find(x=>x.scopes.includes('records:read'))?.id;
+ if(!learner)throw Error('此账号没有可访问的学习者。');
+ const target=learner,format=summaryPage(initialPage)?'first-view-v1':'snapshot-pool-v1';
+ const value=await privateRequest(workspacePath(target,format),{},'records:read',g,ctx,target);
+ if(!isCurrent(g)||learner!==target)return;
+ installReadWorkspace(value,data.account.id);
+}
+function installReadWorkspace(value,accountID){
+ if(value.workspace_encoding!=='first-view-v1'){installFullWorkspace(value,accountID);return}
+ const view=value.first_view;
+ if(!view||!Array.isArray(view.attempts)||!Array.isArray(view.sessions)||!Array.isArray(view.papers))
+  throw new Error('个人工作区摘要暂不可读，请刷新重试。');
+ revision=value.revision;
+ workspaceFirstView={...view,attempts:view.attempts.map(({question_preview,...row})=>
+  question_preview?{...row,question_snapshot:question_preview}:row)};
+}
+
+// First-view controls that need history or can create a change wait for the complete workspace.
+// Navigation and list controls can continue using the read-only view.
+window.addEventListener('click',async event=>{
+ if(!workspaceFirstView)return;
+ const button=event.target.closest?.('#main button, #modal button');
+ if(!button||button.disabled||button.closest('[data-go],[data-list-page],[data-wrong-tab]'))return;
+ if(button.matches('[data-ux-action="center"],[data-ux-action="home"],[data-ux-action="rotate"],[data-action="close"]'))return;
+ event.preventDefault();
+ event.stopImmediatePropagation();
+ if(button.dataset.workspaceLoading)return;
+ button.dataset.workspaceLoading='1';
+ button.setAttribute('aria-busy','true');
+ const g=generation,wanted=route();
+ try{
+  await ensureFullWorkspace();
+  if(isCurrent(g)&&route()===wanted&&button.isConnected)button.click();
+ }catch(e){noticeError(e)}
+ finally{
+  delete button.dataset.workspaceLoading;
+  button.removeAttribute('aria-busy');
+ }
+},true);
 async function bootstrap(){const archiveRoute=route().split('/')[0]==='learning';if(archiveRoute){renderShell();$('#main').innerHTML='<section class="panel empty" role="status">正在读取学习档案…</section>';}try{const g=generation,r=await fetch('/api/v1/session',{credentials:'same-origin',cache:'no-store'});if(!isCurrent(g))return;if(r.ok)await hydrate(await r.json(),g);await render()}catch(e){noticeError(e);if(archiveRoute&&route().split('/')[0]==='learning'&&e.name!=='AbortError'){$('#main').innerHTML='<section class="panel empty" role="alert">学习档案暂未加载，请刷新页面重试。</section>';}else if(!ctx){renderShell();$('#main').innerHTML=landing()}}}
-function openAccounts(){if(authBusy){toast('账号操作进行中，请稍候。');return}modal(modalHead('登录我的学习空间','请输入用户名和密码。')+`<form id="loginForm"><label class="field">用户名<input id="loginEmail" class="input" type="text" autocomplete="username" maxlength="40" required></label><label class="field">密码<input id="loginPassword" class="input" type="password" autocomplete="current-password" required></label><p class="revision-note">使用已有账号登录。新账号通过管理员签发的邀请注册。</p><div class="modal-footer"><button class="button primary" type="submit">登录</button>${user()?btn('退出当前账号','logout'):''}</div><p id="loginError" role="alert"></p></form>`);$('#loginForm').onsubmit=async e=>{e.preventDefault();if(authBusy)return;authBusy=true;const username=$('#loginEmail').value.trim(),password=$('#loginPassword').value,after=pendingAction;$('#loginPassword').value='';try{clearPrivate();renderShell();$('#main').innerHTML=landing();const g=generation,r=await fetch('/api/v1/session/login',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({username,password})}),d=await r.json();if(!isCurrent(g))return;if(!r.ok)throw Error('登录失败，请检查用户名和密码。');await hydrate(d,g);if(!isCurrent(g))return;channel?.postMessage({type:'session-changed'});location.hash='home';await render();toast('已登录，个人档案已恢复。');if(after)await after()}catch(e){noticeError(e);if(!ctx){authBusy=false;openAccounts();$('#loginEmail').value=username;$('#loginError').textContent=e.message}}finally{authBusy=false}}}
+function openAccounts(){if(authBusy){toast('账号操作进行中，请稍候。');return}modal(modalHead('登录我的学习空间','请输入用户名和密码。')+`<form id="loginForm"><label class="field">用户名<input id="loginEmail" class="input" type="text" autocomplete="username" maxlength="40" required></label><label class="field">密码<input id="loginPassword" class="input" type="password" autocomplete="current-password" required></label><p class="revision-note">使用已有账号登录。新账号通过管理员签发的邀请注册。</p><div class="modal-footer"><button class="button primary" type="submit">登录</button>${user()?btn('退出当前账号','logout'):''}</div><p id="loginError" role="alert"></p></form>`);$('#loginForm').onsubmit=async e=>{e.preventDefault();if(authBusy)return;authBusy=true;const username=$('#loginEmail').value.trim(),password=$('#loginPassword').value,after=pendingAction;$('#loginPassword').value='';try{clearPrivate();renderShell();$('#main').innerHTML=landing();const g=generation,r=await fetch('/api/v1/session/login',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({username,password})}),d=await r.json();if(!isCurrent(g))return;if(!r.ok)throw Error('登录失败，请检查用户名和密码。');await hydrate(d,g,'home');if(!isCurrent(g))return;channel?.postMessage({type:'session-changed'});location.hash='home';await render();toast('已登录，个人档案已恢复。');if(after){await ensureFullWorkspace();await after()}}catch(e){noticeError(e);if(!ctx){authBusy=false;openAccounts();$('#loginEmail').value=username;$('#loginError').textContent=e.message}}finally{authBusy=false}}}
 
 let bankFiltersExpanded=false;
 function editorDifficultyBadge(q){
